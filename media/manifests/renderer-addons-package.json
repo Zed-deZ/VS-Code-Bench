@@ -1,0 +1,15 @@
+{
+  "name": "vcbench-renderer-addons",
+  "private": true,
+  "version": "0.4.0",
+  "dependencies": {
+    "hyperframes": "0.8.114",
+    "gsap": "3.13.0",
+    "@remotion/three": "4.0.532",
+    "@react-three/fiber": "9.8.2",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "three": "0.180.0",
+    "remotion": "4.0.532"
+  }
+}

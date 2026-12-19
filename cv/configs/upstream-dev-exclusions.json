@@ -1,0 +1,32 @@
+{
+  "denoising": [
+    "FFDNet-master/testsets/BSD68/test031.png",
+    "FFDNet-master/testsets/BSD68/test039.png"
+  ],
+  "super_resolution": [
+    "Urban100_HR/img_005.png",
+    "Urban100_HR/img_083.png"
+  ],
+  "edge_detection": [
+    "BSDS500-master/BSDS500/data/images/train/15088.jpg",
+    "BSDS500-master/BSDS500/data/images/train/24004.jpg"
+  ],
+  "stereo": [
+    "MiddEval3/trainingQ/Recycle/disp0GT.pfm",
+    "MiddEval3/trainingQ/Teddy/disp0GT.pfm"
+  ],
+  "optical_flow": [
+    "bandage_2",
+    "temple_3"
+  ],
+  "segmentation": [
+    "2007_000032.jpg",
+    "2007_000039.jpg"
+  ],
+  "anomaly_detection": [
+    "39",
+    "43",
+    "61",
+    "7"
+  ]
+}

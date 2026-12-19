@@ -1,0 +1,370 @@
+{
+  "version": "0.4.0",
+  "paid_model_calls": 0,
+  "unit_tests": {
+    "passed": 48,
+    "total": 48
+  },
+  "shared_video_image": "sha256:3eda40484a3aad65b4a464b406764c1b721a27a31d00184d2511590b43f6be94",
+  "video_image_count": 1,
+  "live_software_inventory": {
+    "Pillow": "12.3.0",
+    "numpy": "2.2.6",
+    "opencv-python": "5.0.0.93",
+    "python": "3.10.12",
+    "node": "22.22.0",
+    "ffmpeg": "4.4.2",
+    "ffprobe": "4.4.2",
+    "chromium": "148.0.7778.96",
+    "blender": "4.5.14",
+    "remotion": "4.0.532",
+    "@remotion/cli": "4.0.532",
+    "@remotion/renderer": "4.0.532",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "puppeteer-core": "25.11.0",
+    "p5": "2.3.3",
+    "p5.brush": "2.2.3",
+    "three": "0.180.0",
+    "hyperframes": "0.8.114",
+    "gsap": "3.13.0",
+    "@remotion/three": "4.0.532",
+    "@react-three/fiber": "9.8.2"
+  },
+  "client_condition_comparison": {
+    "model_calls": 0,
+    "cli_calls": 0,
+    "same_video_image": true,
+    "tool_assisted_client_conditions_equal": true,
+    "records": [
+      {
+        "module": "video-generation",
+        "mode": "single-turn",
+        "client": "api",
+        "uid": "video-generation:CA-ADD-1483",
+        "prompt_sha256": "c7613f842b09407ec01f104215565863a4308c37487f3ae0b3a4232c6b3d27d9",
+        "tools_sha256": "6e8db04ef2c294f652242148883608bdc3e89f7caa4644ad7c769459b0817703",
+        "assets": [],
+        "environment_sha256": "446a5ca50fd803a6a8f9756a077230fba84ccdbaf76657bbcd849dc871866149",
+        "condition": {
+          "profile": "full-offline-8s-unlimited-v1",
+          "runtime_sha256": "1a99788a10078177cf0f299f1b4e324dc93d89c351ba719e9e7c8321d8af94ff",
+          "interfaces_sha256": "25a7cc55347e3992c55038dde65c5071c2be5d4aab7b67d25d93548e37f03af5",
+          "image": "sha256:3eda40484a3aad65b4a464b406764c1b721a27a31d00184d2511590b43f6be94",
+          "limits": {
+            "cpus": 8,
+            "memory": "16g",
+            "pids": 512,
+            "user": "1000:1000"
+          },
+          "renderer": {
+            "image": "sha256:3eda40484a3aad65b4a464b406764c1b721a27a31d00184d2511590b43f6be94",
+            "content_sha256": "0ff642485dbfcc4e5190bb2a0e0fd4e2ea3a577e56c3e09ff970c977749eefd1"
+          }
+        }
+      },
+      {
+        "module": "video-generation",
+        "mode": "tool-assisted",
+        "client": "api",
+        "uid": "video-generation:CA-ADD-1483",
+        "prompt_sha256": "b673244dd70480bb591af36661fb5dd8a02d14ce6eafcbeeef75b844e32beafe",
+        "tools_sha256": "46320e0e7c232a9f2ba3462087c2063db19748f4578600f94c0ebd0b01605623",
+        "assets": [],
+        "environment_sha256": "446a5ca50fd803a6a8f9756a077230fba84ccdbaf76657bbcd849dc871866149",
+        "condition": {
+          "profile": "full-online-8s-unlimited-v1",
+          "runtime_sha256": "1a99788a10078177cf0f299f1b4e324dc93d89c351ba719e9e7c8321d8af94ff",
+          "interfaces_sha256": "25a7cc55347e3992c55038dde65c5071c2be5d4aab7b67d25d93548e37f03af5",
+          "image": "sha256:3eda40484a3aad65b4a464b406764c1b721a27a31d00184d2511590b43f6be94",
+          "limits": {
+            "cpus": 8,
+            "memory": "16g",
+            "pids": 512,
+            "user": "1000:1000"
+          },
+          "renderer": {
+            "image": "sha256:3eda40484a3aad65b4a464b406764c1b721a27a31d00184d2511590b43f6be94",
+            "content_sha256": "0ff642485dbfcc4e5190bb2a0e0fd4e2ea3a577e56c3e09ff970c977749eefd1"
+          }
+        }
+      },
+      {
+        "module": "video-generation",
+        "mode": "tool-assisted",
+        "client": "codex",
+        "uid": "video-generation:CA-ADD-1483",
+        "prompt_sha256": "b673244dd70480bb591af36661fb5dd8a02d14ce6eafcbeeef75b844e32beafe",
+        "tools_sha256": "46320e0e7c232a9f2ba3462087c2063db19748f4578600f94c0ebd0b01605623",
+        "assets": [],
+        "environment_sha256": "446a5ca50fd803a6a8f9756a077230fba84ccdbaf76657bbcd849dc871866149",
+        "condition": {
+          "profile": "full-online-8s-unlimited-v1",
+          "runtime_sha256": "1a99788a10078177cf0f299f1b4e324dc93d89c351ba719e9e7c8321d8af94ff",
+          "interfaces_sha256": "25a7cc55347e3992c55038dde65c5071c2be5d4aab7b67d25d93548e37f03af5",
+          "image": "sha256:3eda40484a3aad65b4a464b406764c1b721a27a31d00184d2511590b43f6be94",
+          "limits": {
+            "cpus": 8,
+            "memory": "16g",
+            "pids": 512,
+            "user": "1000:1000"
+          },
+          "renderer": {
+            "image": "sha256:3eda40484a3aad65b4a464b406764c1b721a27a31d00184d2511590b43f6be94",
+            "content_sha256": "0ff642485dbfcc4e5190bb2a0e0fd4e2ea3a577e56c3e09ff970c977749eefd1"
+          }
+        }
+      },
+      {
+        "module": "video-generation",
+        "mode": "tool-assisted",
+        "client": "claude",
+        "uid": "video-generation:CA-ADD-1483",
+        "prompt_sha256": "b673244dd70480bb591af36661fb5dd8a02d14ce6eafcbeeef75b844e32beafe",
+        "tools_sha256": "46320e0e7c232a9f2ba3462087c2063db19748f4578600f94c0ebd0b01605623",
+        "assets": [],
+        "environment_sha256": "446a5ca50fd803a6a8f9756a077230fba84ccdbaf76657bbcd849dc871866149",
+        "condition": {
+          "profile": "full-online-8s-unlimited-v1",
+          "runtime_sha256": "1a99788a10078177cf0f299f1b4e324dc93d89c351ba719e9e7c8321d8af94ff",
+          "interfaces_sha256": "25a7cc55347e3992c55038dde65c5071c2be5d4aab7b67d25d93548e37f03af5",
+          "image": "sha256:3eda40484a3aad65b4a464b406764c1b721a27a31d00184d2511590b43f6be94",
+          "limits": {
+            "cpus": 8,
+            "memory": "16g",
+            "pids": 512,
+            "user": "1000:1000"
+          },
+          "renderer": {
+            "image": "sha256:3eda40484a3aad65b4a464b406764c1b721a27a31d00184d2511590b43f6be94",
+            "content_sha256": "0ff642485dbfcc4e5190bb2a0e0fd4e2ea3a577e56c3e09ff970c977749eefd1"
+          }
+        }
+      },
+      {
+        "module": "video-editing",
+        "mode": "single-turn",
+        "client": "api",
+        "uid": "video-editing:ours_001_01",
+        "prompt_sha256": "09b04b57d9fb0789fa0baf6816b6fff38ba80c8c6ffca78a528d14cf518e9598",
+        "tools_sha256": "0b27e8c1a0fa1de8fe930c1b02bb376e519f32c49285de8612f784295e2cbad6",
+        "assets": [
+          "726c4b1c17771a098d41523ea5d7abacfe55b60e24177b8ca63e7ef5a09f40d8"
+        ],
+        "environment_sha256": "446a5ca50fd803a6a8f9756a077230fba84ccdbaf76657bbcd849dc871866149",
+        "condition": {
+          "profile": "full-offline-8s-unlimited-v1",
+          "runtime_sha256": "1a99788a10078177cf0f299f1b4e324dc93d89c351ba719e9e7c8321d8af94ff",
+          "interfaces_sha256": "25a7cc55347e3992c55038dde65c5071c2be5d4aab7b67d25d93548e37f03af5",
+          "image": "sha256:3eda40484a3aad65b4a464b406764c1b721a27a31d00184d2511590b43f6be94",
+          "limits": {
+            "cpus": 8,
+            "memory": "16g",
+            "pids": 512,
+            "user": "1000:1000"
+          },
+          "renderer": {
+            "image": "sha256:3eda40484a3aad65b4a464b406764c1b721a27a31d00184d2511590b43f6be94",
+            "content_sha256": "0ff642485dbfcc4e5190bb2a0e0fd4e2ea3a577e56c3e09ff970c977749eefd1"
+          }
+        }
+      },
+      {
+        "module": "video-editing",
+        "mode": "tool-assisted",
+        "client": "api",
+        "uid": "video-editing:ours_001_01",
+        "prompt_sha256": "09b04b57d9fb0789fa0baf6816b6fff38ba80c8c6ffca78a528d14cf518e9598",
+        "tools_sha256": "0b27e8c1a0fa1de8fe930c1b02bb376e519f32c49285de8612f784295e2cbad6",
+        "assets": [
+          "726c4b1c17771a098d41523ea5d7abacfe55b60e24177b8ca63e7ef5a09f40d8"
+        ],
+        "environment_sha256": "446a5ca50fd803a6a8f9756a077230fba84ccdbaf76657bbcd849dc871866149",
+        "condition": {
+          "profile": "full-offline-8s-unlimited-v1",
+          "runtime_sha256": "1a99788a10078177cf0f299f1b4e324dc93d89c351ba719e9e7c8321d8af94ff",
+          "interfaces_sha256": "25a7cc55347e3992c55038dde65c5071c2be5d4aab7b67d25d93548e37f03af5",
+          "image": "sha256:3eda40484a3aad65b4a464b406764c1b721a27a31d00184d2511590b43f6be94",
+          "limits": {
+            "cpus": 8,
+            "memory": "16g",
+            "pids": 512,
+            "user": "1000:1000"
+          },
+          "renderer": {
+            "image": "sha256:3eda40484a3aad65b4a464b406764c1b721a27a31d00184d2511590b43f6be94",
+            "content_sha256": "0ff642485dbfcc4e5190bb2a0e0fd4e2ea3a577e56c3e09ff970c977749eefd1"
+          }
+        }
+      },
+      {
+        "module": "video-editing",
+        "mode": "tool-assisted",
+        "client": "codex",
+        "uid": "video-editing:ours_001_01",
+        "prompt_sha256": "09b04b57d9fb0789fa0baf6816b6fff38ba80c8c6ffca78a528d14cf518e9598",
+        "tools_sha256": "0b27e8c1a0fa1de8fe930c1b02bb376e519f32c49285de8612f784295e2cbad6",
+        "assets": [
+          "726c4b1c17771a098d41523ea5d7abacfe55b60e24177b8ca63e7ef5a09f40d8"
+        ],
+        "environment_sha256": "446a5ca50fd803a6a8f9756a077230fba84ccdbaf76657bbcd849dc871866149",
+        "condition": {
+          "profile": "full-offline-8s-unlimited-v1",
+          "runtime_sha256": "1a99788a10078177cf0f299f1b4e324dc93d89c351ba719e9e7c8321d8af94ff",
+          "interfaces_sha256": "25a7cc55347e3992c55038dde65c5071c2be5d4aab7b67d25d93548e37f03af5",
+          "image": "sha256:3eda40484a3aad65b4a464b406764c1b721a27a31d00184d2511590b43f6be94",
+          "limits": {
+            "cpus": 8,
+            "memory": "16g",
+            "pids": 512,
+            "user": "1000:1000"
+          },
+          "renderer": {
+            "image": "sha256:3eda40484a3aad65b4a464b406764c1b721a27a31d00184d2511590b43f6be94",
+            "content_sha256": "0ff642485dbfcc4e5190bb2a0e0fd4e2ea3a577e56c3e09ff970c977749eefd1"
+          }
+        }
+      },
+      {
+        "module": "video-editing",
+        "mode": "tool-assisted",
+        "client": "claude",
+        "uid": "video-editing:ours_001_01",
+        "prompt_sha256": "09b04b57d9fb0789fa0baf6816b6fff38ba80c8c6ffca78a528d14cf518e9598",
+        "tools_sha256": "0b27e8c1a0fa1de8fe930c1b02bb376e519f32c49285de8612f784295e2cbad6",
+        "assets": [
+          "726c4b1c17771a098d41523ea5d7abacfe55b60e24177b8ca63e7ef5a09f40d8"
+        ],
+        "environment_sha256": "446a5ca50fd803a6a8f9756a077230fba84ccdbaf76657bbcd849dc871866149",
+        "condition": {
+          "profile": "full-offline-8s-unlimited-v1",
+          "runtime_sha256": "1a99788a10078177cf0f299f1b4e324dc93d89c351ba719e9e7c8321d8af94ff",
+          "interfaces_sha256": "25a7cc55347e3992c55038dde65c5071c2be5d4aab7b67d25d93548e37f03af5",
+          "image": "sha256:3eda40484a3aad65b4a464b406764c1b721a27a31d00184d2511590b43f6be94",
+          "limits": {
+            "cpus": 8,
+            "memory": "16g",
+            "pids": 512,
+            "user": "1000:1000"
+          },
+          "renderer": {
+            "image": "sha256:3eda40484a3aad65b4a464b406764c1b721a27a31d00184d2511590b43f6be94",
+            "content_sha256": "0ff642485dbfcc4e5190bb2a0e0fd4e2ea3a577e56c3e09ff970c977749eefd1"
+          }
+        }
+      }
+    ]
+  },
+  "technical_fixtures": [
+    {
+      "uid": "image:paintbench__color_change__6_blending_default_baseline",
+      "sha256": "abbf7ced5fd54d700ea6f65889561640b87dd53376550ead50f50ec7a933382a",
+      "fixture_only": true,
+      "full_decode": false
+    },
+    {
+      "uid": "video-generation:CA-ADD-1483",
+      "sha256": "7ea0440ee78da7e1ead65425133edd50c82f4a9ada00f563114ae23f580b2854",
+      "fixture_only": true,
+      "full_decode": true
+    },
+    {
+      "uid": "video-editing:ours_001_01",
+      "sha256": "c9d8beb3b5463626331970d834dd99c01ddb198bcf17aa142f53e61c3435a8a2",
+      "fixture_only": true,
+      "full_decode": true
+    }
+  ],
+  "tool_assisted_api_workflow": {
+    "fixture_only": true,
+    "client": "api",
+    "paid_model_calls": 0,
+    "asset_transport": "synthetic fixture",
+    "uid": "video-generation:CA-ADD-1483",
+    "actions": [
+      "search_assets",
+      "download_asset",
+      "submit",
+      "finish"
+    ],
+    "condition": {
+      "profile": "full-online-8s-unlimited-v1",
+      "runtime_sha256": "d9bf28cccf2d07d8c97363c69b0c15ae25e6a8aca9b019d1a9facba776441f3e",
+      "image": "sha256:a152aee5705e6619ea24725d4f4fa5d6f3eedff22605c6496b06a2917078aed2",
+      "limits": {
+        "cpus": 8,
+        "memory": "16g",
+        "pids": 512,
+        "user": "1000:1000"
+      },
+      "renderer": {
+        "image": "sha256:a152aee5705e6619ea24725d4f4fa5d6f3eedff22605c6496b06a2917078aed2",
+        "content_sha256": "ff3fa690d39172d01fd24e6209cad729d78cc4fc99a1371c8fb0b1941757dcbf"
+      }
+    },
+    "kernel_limits": {
+      "cpu_max": "800000 100000",
+      "cpu_quota": null,
+      "cpu_period": null,
+      "memory": "17179869184"
+    },
+    "network": "none",
+    "license": "CC0",
+    "original_sha256": "0a794b7ab2a9413ffcf2f0a16dc23804207ea7207fee4eb83a51f56d1639fcc7",
+    "probe": {
+      "width": 1280,
+      "height": 720,
+      "fps": "24/1",
+      "frames": 192,
+      "duration": 8.0,
+      "codec": "h264",
+      "pixel_format": "yuv420p",
+      "has_audio": false
+    },
+    "artifact_sha256": "e708c422f3cbe69cb4f7ef00f2c538cacd1a3a502828d791dfea35c9094f7440"
+  },
+  "input_audit": {
+    "verified": {
+      "image": 539,
+      "video-generation": 1260,
+      "video-editing": 500
+    },
+    "errors": []
+  },
+  "suites": {
+    "sample": 1,
+    "reference": 1039,
+    "full": 2299
+  },
+  "isolated_container": {
+    "network": "none",
+    "host_account_mounts": false,
+    "image": "sha256:3eda40484a3aad65b4a464b406764c1b721a27a31d00184d2511590b43f6be94",
+    "results": [
+      {
+        "step": "install",
+        "returncode": 0
+      },
+      {
+        "step": "smoke",
+        "returncode": 0
+      },
+      {
+        "step": "help",
+        "returncode": 0
+      }
+    ]
+  },
+  "distribution": {
+    "file": "dist/visual_coding_bench-0.4.0-py3-none-any.whl",
+    "bytes": 230412,
+    "sha256": "317b630077dbd1c035c4b80179d3965f60b9a70857e1195bf6f03a27063242e3"
+  },
+  "install_notes": "Fresh relocated virtual environment; offline wheels; existing Linux system dependencies.",
+  "initial_migration_failure": "Long temporary-directory paths exceeded the Unix socket path limit. Fixed private short socket paths and reran all 45 tests successfully.",
+  "scoring_all_sources_ready": false,
+  "uploaded": false,
+  "dependency_audit": "dependency-audit.json",
+  "external_asset_channel_ready_on_audit_host": false,
+  "public_runtime_instructions": "Shared Linux interface document; its SHA256 is bound to each run condition"
+}

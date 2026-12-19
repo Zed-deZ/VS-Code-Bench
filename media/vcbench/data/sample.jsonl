@@ -1,0 +1,1 @@
+{"module":"image","id":"sample-blue-square","source":"sample-pixels","splits":["sample"],"inputs":[],"prompt":"Return a complete SVG of width and height 64, filled uniformly with #0000ff. Reply with ROUTE=svg on its own first line followed by the SVG."}

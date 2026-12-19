@@ -1,0 +1,14 @@
+.venv*/
+.linux-env/
+.clients*/
+.npm-cache*/
+acceptance/
+runs/
+__pycache__/
+*.egg-info/
+build/
+dist/
+model.toml
+.pip-cache/
+server/
+vcbench-linux

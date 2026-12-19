@@ -1,0 +1,11 @@
+include LICENSE NOTICE THIRD_PARTY.md README.md
+recursive-include vcbench/data *.json *.jsonl *.md
+recursive-include examples *.toml *.json
+recursive-include docs *.md
+
+include REPAIR_NOTES.zh-CN.md
+
+recursive-include vcbench/repair *.json
+recursive-include tests *.py
+
+include RELEASE_NOTES_0.4.2.md QUICKSTART.md

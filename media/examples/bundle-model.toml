@@ -1,0 +1,27 @@
+output = "runs"
+[packages]
+image = "packages/image"
+video-generation = "packages/video-generation"
+video-editing = "packages/video-editing"
+[video]
+runtime = "runtime.json"
+ffmpeg = "ffmpeg"
+ffprobe = "ffprobe"
+[api]
+endpoint_kind = "provider" # Use "relay" for a proxy; its internal dispatches are not observable.
+wire = "chat" # "responses" or "messages" must match the configured endpoint.
+endpoint_env = "VCBENCH_ENDPOINT"
+key_env = "VCBENCH_API_KEY"
+model_env = "VCBENCH_API_MODEL"
+max_tokens = 8192 # Set the limit supported by your model; no GLM-specific default.
+timeout = 600
+[codex]
+binary = "codex"
+model_env = "VCBENCH_CODEX_MODEL"
+effort = "high"
+[claude]
+binary = "claude"
+model_env = "VCBENCH_CLAUDE_MODEL"
+[scoring]
+# Original source evaluators may need additional weights or private references.
+# See docs/SCORERS.md. No scorer is run unless explicitly requested.

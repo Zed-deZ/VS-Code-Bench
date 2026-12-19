@@ -1,0 +1,14 @@
+.venv*/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.cv_coding_bench_private/
+/data/
+predictions/
+workspace/
+outputs/
+*.egg-info/
+.env
+.env.*
+*.log
+runs/

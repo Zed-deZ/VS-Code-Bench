@@ -1,0 +1,996 @@
+{
+  "image": "sha256:3eda40484a3aad65b4a464b406764c1b721a27a31d00184d2511590b43f6be94",
+  "fonts": [
+    {
+      "path": "/usr/share/fonts/opentype/urw-base35/URWBookman-LightItalic.otf",
+      "family": "URW Bookman",
+      "sha256": "ed722e6c2996b08e8516d27a7c017972cfabf5d1736b496b6526da78fd17691a"
+    },
+    {
+      "path": "/usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf",
+      "family": "Liberation Sans",
+      "sha256": "36efda825bcd7d1de846204c3adad51ced9d9b5cb7df571fb33edc21207e324a"
+    },
+    {
+      "path": "/usr/share/fonts/type1/gsfonts/a010033l.pfb",
+      "family": "URW Gothic L",
+      "sha256": "77d1395b1d96c7768c3bb3dd32157339a275895c961a6733d803d62bf486ba92"
+    },
+    {
+      "path": "/usr/share/fonts/type1/gsfonts/p052024l.pfb",
+      "family": "URW Palladio L",
+      "sha256": "80642bf6ad1b6cc664db5630f029755fc815aa751d5f9a92bd9eb1b9e6f72ee3"
+    },
+    {
+      "path": "/usr/share/fonts/truetype/liberation/LiberationMono-Italic.ttf",
+      "family": "Liberation Mono",
+      "sha256": "1b09e2a1d70adf339048943b21037462c56108411817bf6988c86cb88289fc34"
+    },
+    {
+      "path": "/usr/share/fonts/truetype/liberation2/LiberationSerif-Regular.ttf",
+      "family": "Liberation Serif",
+      "sha256": "29d12439831b7f59194efec85872f24f54eff05738933f9a860220d2abff88ba"
+    },
+    {
+      "path": "/usr/share/fonts/type1/urw-base35/StandardSymbolsPS.t1",
+      "family": "Standard Symbols PS",
+      "sha256": "b2f78d6ad103708a4483f75087c6ecb71753e9210170c14462b37ef05a3f957a"
+    },
+    {
+      "path": "/usr/share/fonts/type1/gsfonts/p052004l.pfb",
+      "family": "URW Palladio L",
+      "sha256": "8ae467542d04b14835deae6436e87725896e59240f16ddd1053af7af8a2f3727"
+    },
+    {
+      "path": "/usr/share/fonts/truetype/noto/NotoMono-Regular.ttf",
+      "family": "Noto Mono",
+      "sha256": "41fd7ccc82375e2a1e47f0cc2c941c14d7c99ba2f57cf69c9f738d07fb257686"
+    },
+    {
+      "path": "/usr/share/fonts/truetype/liberation2/LiberationSans-Bold.ttf",
+      "family": "Liberation Sans",
+      "sha256": "ba0e0dc3f7aca5b0afbc31e800531ee43be3aa79ae35b2ef1f6470a9547765c4"
+    },
+    {
+      "path": "/usr/share/fonts/opentype/tlwg/Loma.otf",
+      "family": "Loma",
+      "sha256": "e14126fe603116a6da8fb54822e8521589983d17d78cae489e98faed4b2f4cd2"
+    },
+    {
+      "path": "/usr/share/fonts/type1/gsfonts/n021023l.pfb",
+      "family": "Nimbus Roman No9 L",
+      "sha256": "6fa613e96c6e7a65f16882b5f71281eef04b6fc0d12361d372e042d3733c2860"
+    },
+    {
+      "path": "/usr/share/fonts/type1/urw-base35/P052-Roman.t1",
+      "family": "P052",
+      "sha256": "99a8259f8eaec4604ad8794dc63e67b0d4fe189bdf6acbd1a7047dbe1ef9c86f"
+    },
+    {
+      "path": "/usr/share/fonts/type1/urw-base35/NimbusSans-BoldItalic.t1",
+      "family": "Nimbus Sans",
+      "sha256": "73871c05c5c4670d39b690b802aacd5369b9209256ff3abe7db755c276e2deda"
+    },
+    {
+      "path": "/usr/share/fonts/opentype/urw-base35/NimbusSansNarrow-Oblique.otf",
+      "family": "Nimbus Sans Narrow",
+      "sha256": "6fd8dd67ab951f36f66563ef8443bafdf10836e73ebe856f85f4a9c282293585"
+    },
+    {
+      "path": "/usr/share/fonts/truetype/liberation/LiberationSansNarrow-Regular.ttf",
+      "family": "Liberation Sans Narrow",
+      "sha256": "c38ab9b51080956ac4e1625bb354d14a8849c97a5312168d45858710692450bb"
+    },
+    {
+      "path": "/usr/share/fonts/opentype/urw-base35/NimbusMonoPS-Italic.otf",
+      "family": "Nimbus Mono PS",
+      "sha256": "7f1f85498027e07befadd3c7592518909b9e8c7f96ee5615e0b21be0c399c4b4"
+    },
+    {
+      "path": "/usr/share/fonts/opentype/tlwg/Loma-Oblique.otf",
+      "family": "Loma",
+      "sha256": "133e6af2dcdfea629bc734f2bbbbd7d66cff2040ffb0b197571740c23d87e3c6"
+    },
+    {
+      "path": "/usr/share/fonts/truetype/liberation/LiberationSansNarrow-Bold.ttf",
+      "family": "Liberation Sans Narrow",
+      "sha256": "4f0d8baddbdd9abc13a12d809e6b1f15fecd265a4d2ba0d5f3ad492113982627"
+    },
+    {
+      "path": "/usr/share/fonts/truetype/dejavu/DejaVuSans-ExtraLight.ttf",
+      "family": "DejaVu Sans,DejaVu Sans Light",
+      "sha256": "1b08ff988f63f2a522bc0c270fd61b967cc881fd4e88a1c754dea292e5b9584c"
+    },
+    {
+      "path": "/usr/share/fonts/opentype/urw-base35/NimbusSans-Bold.otf",
+      "family": "Nimbus Sans",
+      "sha256": "7f33328e6b4d4cd21b45fa625791928c9407dc702db6780e56b09ca9a3ecaa67"
+    },
+    {
+      "path": "/usr/share/fonts/opentype/urw-base35/P052-Bold.otf",
+      "family": "P052",
+      "sha256": "ba6503baaf0f9e4e40a69cc4c0e57049fbde313fe183aba8fe823208337a94af"
+    },
+    {
+      "path": "/usr/share/fonts/truetype/dejavu/DejaVuSans-BoldOblique.ttf",
+      "family": "DejaVu Sans",
+      "sha256": "0c6513ec0ec9f1ab20911c1bc504d8147181b4a629617a554a4a1e5092217a98"
+    },
+    {
+      "path": "/usr/share/fonts/opentype/urw-base35/D050000L.otf",
+      "family": "D050000L",
+      "sha256": "a7bd946b69ae526328f26b5339fb31057dd40950d7b60598f36b2bd06542f105"
+    },
+    {
+      "path": "/usr/share/fonts/type1/urw-base35/URWGothic-Demi.t1",
+      "family": "URW Gothic",
+      "sha256": "83cb6f17a042dea63345e222593be1a1ccb13ded278482d13f6511cad0768c54"
+    },
+    {
+      "path": "/usr/share/fonts/type1/gsfonts/b018032l.pfb",
+      "family": "URW Bookman L",
+      "sha256": "e2688315ac02ce3a0c1687e66e6130e19e387d361217a33b2e5467c0f6f1491d"
+    },
+    {
+      "path": "/usr/share/fonts/truetype/noto/NotoSansMono-Bold.ttf",
+      "family": "Noto Sans Mono",
+      "sha256": "b22563d5f03b345a62115e78d8789c9ed99c2cfa8059fad6e7a5c4ced288e21e"
+    },
+    {
+      "path": "/usr/share/fonts/type1/urw-base35/NimbusSans-Italic.t1",
+      "family": "Nimbus Sans",
+      "sha256": "b0527ec015601b5d29eecdb75a982b39fe316d5d53caf45108d712f99debe98e"
+    },
+    {
+      "path": "/usr/share/fonts/truetype/freefont/FreeSerifBoldItalic.ttf",
+      "family": "FreeSerif",
+      "sha256": "aa5e55b4370ef31c399a45fc84d355045ea21541fe08f84702d7a7ca9af60d7f"
+    },
+    {
+      "path": "/usr/share/fonts/type1/urw-base35/NimbusMonoPS-Bold.t1",
+      "family": "Nimbus Mono PS",
+      "sha256": "63e2c80d0e6983c68dd986f7044944e9f58463f8bb118c21fb4372c298906b18"
+    },
+    {
+      "path": "/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf",
+      "family": "Liberation Sans",
+      "sha256": "c2d334cafbd28522007cc16970db8db4a75256123594a43fe07f89cfceb5bacc"
+    },
+    {
+      "path": "/usr/share/fonts/truetype/liberation2/LiberationSans-Regular.ttf",
+      "family": "Liberation Sans",
+      "sha256": "8d91388f1d3604b3b8ae0e3ee2d140e50cd6122f9214514f4aca772540a4076d"
+    },
+    {
+      "path": "/usr/share/fonts/type1/urw-base35/NimbusRoman-Italic.t1",
+      "family": "Nimbus Roman",
+      "sha256": "0c5cc5161c325440ed7a9de00869535e8f10f0eeccf1e65dbcd2c387ffbc1eb4"
+    },
+    {
+      "path": "/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc",
+      "family": "Noto Sans CJK SC",
+      "sha256": "b76b0433203017ca80401b2ee0dd69350349871c4b19d504c34dbdd80541690a"
+    },
+    {
+      "path": "/usr/share/fonts/opentype/urw-base35/NimbusRoman-BoldItalic.otf",
+      "family": "Nimbus Roman",
+      "sha256": "c84bcb17ab4ee54f16dadad6a3b0b2df37a24f9fc812897c4a59eeca785a5dec"
+    },
+    {
+      "path": "/usr/share/fonts/truetype/freefont/FreeSansOblique.ttf",
+      "family": "FreeSans",
+      "sha256": "5bcc39f647da898f0448c3fb40cbbff9fe120448269bf940529bc5037309cc3e"
+    },
+    {
+      "path": "/usr/share/fonts/type1/urw-base35/D050000L.t1",
+      "family": "D050000L",
+      "sha256": "51cc2fe0953718f9fc93e0de7853a700557cc8d0cd58089c9a2d531d06c8fa4b"
+    },
+    {
+      "path": "/usr/share/fonts/type1/urw-base35/NimbusRoman-Regular.t1",
+      "family": "Nimbus Roman",
+      "sha256": "cd63681b669f41d2b1cc828a6e26eeeee668ae3f9144f6ae2c1bad971fc146f2"
+    },
+    {
+      "path": "/usr/share/fonts/truetype/freefont/FreeSansBoldOblique.ttf",
+      "family": "FreeSans",
+      "sha256": "66472ae726edad46bb5dae497e74f10afc61317bc6e02336927a22391d05adde"
+    },
+    {
+      "path": "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",
+      "family": "DejaVu Sans",
+      "sha256": "d1c3ff99f1e1ce1827a33efd4dad81f40babda06bff9e43bd7591c86662a287b"
+    },
+    {
+      "path": "/usr/share/fonts/type1/gsfonts/p052003l.pfb",
+      "family": "URW Palladio L",
+      "sha256": "166049b8837615bc74818827994a6cf831c89606fc4ef1bedf7e56f1781d7fb1"
+    },
+    {
+      "path": "/usr/share/fonts/truetype/libreoffice/opens___.ttf",
+      "family": "OpenSymbol",
+      "sha256": "bdb5344dbda18b500a7b824e60b40995c5bed59ad3ad6d02c799becf909400c4"
+    },
+    {
+      "path": "/usr/share/fonts/truetype/dejavu/DejaVuSerifCondensed-Italic.ttf",
+      "family": "DejaVu Serif,DejaVu Serif Condensed",
+      "sha256": "d38bc359e7082fdc7c33bb874d49146d386a84e97aadc1c164512f7379f99c5b"
+    },
+    {
+      "path": "/usr/share/fonts/truetype/unifont/unifont.ttf",
+      "family": "Unifont",
+      "sha256": "6f5bd2a81e34896871da96a87636f03e7ccc2ab8f66c8d8242af6afce3458cbc"
+    },
+    {
+      "path": "/usr/share/fonts/opentype/urw-base35/P052-BoldItalic.otf",
+      "family": "P052",
+      "sha256": "63e15828175e55559ae09c9bdcd09fc0354537657d43109edb6e2a5509f8299f"
+    },
+    {
+      "path": "/usr/share/fonts/truetype/liberation/LiberationMono-BoldItalic.ttf",
+      "family": "Liberation Mono",
+      "sha256": "a2ab7fe6f5bd7c2bc59ca7f5f4212f165dc174cbbab366cab171df4e73939aa2"
+    },
+    {
+      "path": "/usr/share/fonts/type1/urw-base35/NimbusMonoPS-Regular.t1",
+      "family": "Nimbus Mono PS",
+      "sha256": "b1c0f23ba9732ee495ea52658684dc36064d3c439ac81b7dfcf922e790e5160f"
+    },
+    {
+      "path": "/usr/share/fonts/truetype/liberation2/LiberationMono-Regular.ttf",
+      "family": "Liberation Mono",
+      "sha256": "6b3809450cf6253b36d157198dc15004a5fbade9abad5543c377feb7bb29139c"
+    },
+    {
+      "path": "/usr/share/fonts/truetype/wqy/wqy-zenhei.ttc",
+      "family": "WenQuanYi Zen Hei Sharp,\u6587\u6cc9\u9a5b\u9ede\u9663\u6b63\u9ed1,\u6587\u6cc9\u9a7f\u70b9\u9635\u6b63\u9ed1",
+      "sha256": "79c18ebe7b811951e8311bad7103ebeae8c337ed9988ea69e8a78a66cfe029b9"
+    },
+    {
+      "path": "/usr/share/fonts/truetype/liberation/LiberationSerif-Regular.ttf",
+      "family": "Liberation Serif",
+      "sha256": "8d6951ea5fc4a9656df4802227292c7943186364929f00b97629e70daf228439"
+    },
+    {
+      "path": "/usr/share/fonts/opentype/noto/NotoSerifCJK-Regular.ttc",
+      "family": "Noto Serif CJK TC",
+      "sha256": "a04178ec485dffdff7cc0c0c20e1fce9202d7e2160d805e8e44a4c8841c58481"
+    },
+    {
+      "path": "/usr/share/fonts/opentype/noto/NotoSansCJK-Bold.ttc",
+      "family": "Noto Sans CJK TC",
+      "sha256": "faa5f3656a78b2e2d450d27fe8382c778bc2b6bb5ea29c986664a6a435056ceb"
+    },
+    {
+      "path": "/usr/share/fonts/type1/gsfonts/n019023l.pfb",
+      "family": "Nimbus Sans L",
+      "sha256": "b618e95e267af0d694df83d5dbde0adac5d3f2db1d81b8b0e1b4dfee0f8b7545"
+    },
+    {
+      "path": "/usr/share/fonts/type1/urw-base35/URWBookman-Light.t1",
+      "family": "URW Bookman",
+      "sha256": "17c7e83cf66537d631a9e0920af9bfa37c8db1a40e29d951869c3562100174ca"
+    },
+    {
+      "path": "/usr/share/fonts/type1/gsfonts/p052023l.pfb",
+      "family": "URW Palladio L",
+      "sha256": "64e4ba5bda2703d21a716b730570c3f401e75dcde74b23957de27bcab3f81680"
+    },
+    {
+      "path": "/usr/share/fonts/type1/gsfonts/z003034l.pfb",
+      "family": "URW Chancery L",
+      "sha256": "013bfc436a69624fcebd16e41c8d2a35a47213e7b765d241c0c811cb237b452f"
+    },
+    {
+      "path": "/usr/share/fonts/truetype/unifont/unifont_csur.ttf",
+      "family": "Unifont CSUR",
+      "sha256": "e1cae775ce46c7de54fb0e9b030b55a9e8a603edb95b43f9a393cfda6567729d"
+    },
+    {
+      "path": "/usr/share/fonts/type1/gsfonts/a010013l.pfb",
+      "family": "URW Gothic L",
+      "sha256": "ef6cd71620433f650ab4b8022318b261858f4a82ddf87059ad515d355ff2f1cf"
+    },
+    {
+      "path": "/usr/share/fonts/type1/gsfonts/a010015l.pfb",
+      "family": "URW Gothic L",
+      "sha256": "eac51ed7a89406f65b7365aa19677159a912e0de13216eb27133fb90bfaf2477"
+    },
+    {
+      "path": "/usr/share/fonts/truetype/dejavu/DejaVuMathTeXGyre.ttf",
+      "family": "DejaVu Math TeX Gyre",
+      "sha256": "cec1516aa62148981865ba26b78c09400ad5c986158f4b88575c5471c7914637"
+    },
+    {
+      "path": "/usr/share/fonts/X11/Type1/c0611bt_.pfb",
+      "family": "Courier 10 Pitch",
+      "sha256": "69dd50c4078f8b7c3d50dedc85dec8e4316c0b4f86df1737c3af9b9b8aa51eef"
+    },
+    {
+      "path": "/usr/share/fonts/type1/urw-base35/P052-Bold.t1",
+      "family": "P052",
+      "sha256": "8e56ad1e6b08c6c931d4ff93fa4388abc6ea5be8c6a0ab23d0fdf9a504c1cdba"
+    },
+    {
+      "path": "/usr/share/fonts/type1/urw-base35/URWBookman-LightItalic.t1",
+      "family": "URW Bookman",
+      "sha256": "ab7166058aefa485d11109195a0736633c17e5ad2164083492d94418ee0a657e"
+    },
+    {
+      "path": "/usr/share/fonts/opentype/urw-base35/NimbusSans-Regular.otf",
+      "family": "Nimbus Sans",
+      "sha256": "7c25be4d78155523080ab85b10277150657ff7dabbcad7037bdd536c9b6d0d08"
+    },
+    {
+      "path": "/usr/share/fonts/opentype/noto/NotoSerifCJK-Bold.ttc",
+      "family": "Noto Serif CJK SC",
+      "sha256": "a5d4b046c127da3d7c72f98b46c41489cd29bf52abfdf18aba920903e920d4ac"
+    },
+    {
+      "path": "/usr/share/fonts/type1/urw-base35/C059-Bold.t1",
+      "family": "C059",
+      "sha256": "78110e7b34a1e89c86f010ae1fb87d3cffba73bbd557374bd16dfd41bdc3c60f"
+    },
+    {
+      "path": "/usr/share/fonts/X11/Type1/c0419bt_.pfb",
+      "family": "Courier 10 Pitch",
+      "sha256": "0e15626ca60d95e49ac15352f5c7f1837eb6dc9b6a353357012ce54a5b37015c"
+    },
+    {
+      "path": "/usr/share/fonts/truetype/freefont/FreeSerifBold.ttf",
+      "family": "FreeSerif",
+      "sha256": "71804cf75fed084444f4fbfe1cc8cc570fc72358e70751cc428665a739e7342b"
+    },
+    {
+      "path": "/usr/share/fonts/truetype/dejavu/DejaVuSansCondensed-Bold.ttf",
+      "family": "DejaVu Sans,DejaVu Sans Condensed",
+      "sha256": "7d89d85f537dd4a84aedfbfb83a949513badb4eefc93813fdc3f15a07e911e66"
+    },
+    {
+      "path": "/usr/share/fonts/type1/urw-base35/URWGothic-Book.t1",
+      "family": "URW Gothic",
+      "sha256": "aebc5a18ff50235f0850b3812d86a29d18932c4bb8a097b004b8abafc433a395"
+    },
+    {
+      "path": "/usr/share/fonts/truetype/liberation2/LiberationMono-Bold.ttf",
+      "family": "Liberation Mono",
+      "sha256": "29534b0aad22fa386843365da6f04102df8d6a076e06a2a5ce270f83dd1bf351"
+    },
+    {
+      "path": "/usr/share/fonts/opentype/ipafont-gothic/ipagp.ttf",
+      "family": "IPAPGothic,IPA P\u30b4\u30b7\u30c3\u30af",
+      "sha256": "a63f6153841e56ec9df1b31a54d98d3f41d8aaa1c3d8df30a33502296f5b8068"
+    },
+    {
+      "path": "/usr/share/fonts/type1/urw-base35/NimbusMonoPS-BoldItalic.t1",
+      "family": "Nimbus Mono PS",
+      "sha256": "f9006fd0749c906fe51a570bb246883e0af127eff2ca13cdbd250db3e5a1cec9"
+    },
+    {
+      "path": "/usr/share/fonts/type1/gsfonts/c059013l.pfb",
+      "family": "Century Schoolbook L",
+      "sha256": "34218d1c2710553f528cf8296b37eff98119b174aa48e454dc41ad31f855232c"
+    },
+    {
+      "path": "/usr/share/fonts/opentype/porson/GFSPorson.otf",
+      "family": "GFS Porson",
+      "sha256": "94883e6d8fbb7c5346c9ca2b5125551edeebb2c8a459afaab7ada03fb05d7d1d"
+    },
+    {
+      "path": "/usr/share/fonts/opentype/urw-base35/URWGothic-BookOblique.otf",
+      "family": "URW Gothic",
+      "sha256": "ec4e947734950fd344918e560bc8ad0c5d8b17d0ab4853988824f13b9f77e53f"
+    },
+    {
+      "path": "/usr/share/fonts/opentype/urw-base35/NimbusSans-BoldItalic.otf",
+      "family": "Nimbus Sans",
+      "sha256": "3f47fb34fcb7de09f8cbc9f305191340ddebf7a068419f4bb5f49287dea59b87"
+    },
+    {
+      "path": "/usr/share/fonts/opentype/urw-base35/NimbusRoman-Italic.otf",
+      "family": "Nimbus Roman",
+      "sha256": "b7c424e6cb79baddfcdcd9a9d87f9fc4fdd06f0e5160066e2b2e47bcd647c7b9"
+    },
+    {
+      "path": "/usr/share/fonts/type1/gsfonts/b018035l.pfb",
+      "family": "URW Bookman L",
+      "sha256": "16526dfa90e0ece54fb38ceb84fa90db527e0df42b37f89e37b7a2cbfd5a2624"
+    },
+    {
+      "path": "/usr/share/fonts/truetype/liberation/LiberationSans-Italic.ttf",
+      "family": "Liberation Sans",
+      "sha256": "f71f02009bd7320571db05b7459c7db92a1f5f68ac619009a2f637e18c7a93f9"
+    },
+    {
+      "path": "/usr/share/fonts/truetype/freefont/FreeMonoBoldOblique.ttf",
+      "family": "FreeMono",
+      "sha256": "3464946cc673711bb9c65a5280ea87356e8a64d25601e84d682364178330a43d"
+    },
+    {
+      "path": "/usr/share/fonts/type1/urw-base35/NimbusSansNarrow-BoldOblique.t1",
+      "family": "Nimbus Sans Narrow",
+      "sha256": "df4df8204bc5ac63dc13162e9a604adadebb779fd524d6f457fec118d530af31"
+    },
+    {
+      "path": "/usr/share/fonts/type1/gsfonts/n021024l.pfb",
+      "family": "Nimbus Roman No9 L",
+      "sha256": "4ab074a206a8d326f3412f8e31993b84ed26cbb68f471a181cdbabc30732b6be"
+    },
+    {
+      "path": "/usr/share/fonts/type1/urw-base35/Z003-MediumItalic.t1",
+      "family": "Z003",
+      "sha256": "84ff513d45b7255ddc1ac0bad4b03b1a0fd055f9093617034b59d333ec77b1b6"
+    },
+    {
+      "path": "/usr/share/fonts/opentype/tlwg/Loma-BoldOblique.otf",
+      "family": "Loma",
+      "sha256": "d7e3ba82a6605b3e6f126d4a77b78cbf0694f17a5a79fb8e9709936234b04700"
+    },
+    {
+      "path": "/usr/share/fonts/truetype/noto/NotoSansMono-Regular.ttf",
+      "family": "Noto Sans Mono",
+      "sha256": "6b692c4b6d15ccf59f1c1fe8d11cb8a92f51960f3e9f1f523781755a3af7e29f"
+    },
+    {
+      "path": "/usr/share/fonts/type1/gsfonts/n019004l.pfb",
+      "family": "Nimbus Sans L",
+      "sha256": "39e6e8263593c1c9949690b5ee8d8413a88bc7c43a512925c997969006d61855"
+    },
+    {
+      "path": "/usr/share/fonts/type1/urw-base35/P052-Italic.t1",
+      "family": "P052",
+      "sha256": "d384c8219f35cee51693c0ee09247fbf395910f7e6259e0956a90ab5173a8dbf"
+    },
+    {
+      "path": "/usr/share/fonts/type1/gsfonts/n019024l.pfb",
+      "family": "Nimbus Sans L",
+      "sha256": "f7c79b3664bf84f1bfc7be92530532924656279b4946af05efebe0069ca8afbe"
+    },
+    {
+      "path": "/usr/share/fonts/truetype/liberation/LiberationSerif-BoldItalic.ttf",
+      "family": "Liberation Serif",
+      "sha256": "23d013c7c9708b09be7517ddc3bff8322c5dfa16c629a68f6be2a860e2693698"
+    },
+    {
+      "path": "/usr/share/fonts/type1/urw-base35/URWBookman-DemiItalic.t1",
+      "family": "URW Bookman",
+      "sha256": "c2877b3b139dec0544fa9b924517ccaa30600a206e89a9b9f89707ee003cbdfe"
+    },
+    {
+      "path": "/usr/share/fonts/truetype/liberation/LiberationSans-BoldItalic.ttf",
+      "family": "Liberation Sans",
+      "sha256": "2e5f6a48571d50f277598c533dea4f659abce53335fb475aa2bc45bd2527f1d0"
+    },
+    {
+      "path": "/usr/share/fonts/opentype/urw-base35/URWBookman-DemiItalic.otf",
+      "family": "URW Bookman",
+      "sha256": "4d9dbaae8178ffa2f5d557245d09dc968eeac9eed7e453cc2db4cc6a9aacb44d"
+    },
+    {
+      "path": "/usr/share/fonts/type1/urw-base35/URWGothic-DemiOblique.t1",
+      "family": "URW Gothic",
+      "sha256": "bcd4c23341a2324459079f8757f6761cfc0c95781d61a4baf4132453ba80a832"
+    },
+    {
+      "path": "/usr/share/fonts/opentype/urw-base35/NimbusMonoPS-Regular.otf",
+      "family": "Nimbus Mono PS",
+      "sha256": "4f225ca8e13acb16f733ce741693105e527d5f7a5443901b9ecc190fca4e149b"
+    },
+    {
+      "path": "/usr/share/fonts/type1/gsfonts/n021004l.pfb",
+      "family": "Nimbus Roman No9 L",
+      "sha256": "372b66a5816f2c31323ef4b56166a6d89356bda6cc6276fa41532fc2f970807d"
+    },
+    {
+      "path": "/usr/share/fonts/type1/urw-base35/URWGothic-BookOblique.t1",
+      "family": "URW Gothic",
+      "sha256": "03dd97fc09205d48cfb02cb00e1bb181cb10b1aeadef814ac107de21eb91c0b4"
+    },
+    {
+      "path": "/usr/share/fonts/truetype/freefont/FreeSerif.ttf",
+      "family": "FreeSerif",
+      "sha256": "94e0d02a27b8923b5695349dea45d4c4ba6367e9c3df29eff368f6a57896a065"
+    },
+    {
+      "path": "/usr/share/fonts/truetype/liberation/LiberationSansNarrow-BoldItalic.ttf",
+      "family": "Liberation Sans Narrow",
+      "sha256": "696e1c1106b1f0498e3a51432c75ef70d63445cc035f93acb3ae40b7707d23e9"
+    },
+    {
+      "path": "/usr/share/fonts/type1/urw-base35/C059-Roman.t1",
+      "family": "C059",
+      "sha256": "be8224624a91fc315b66bbf640e18ebddc79076937bdb3bbb5b96aaf90ec84c5"
+    },
+    {
+      "path": "/usr/share/fonts/truetype/liberation2/LiberationMono-Italic.ttf",
+      "family": "Liberation Mono",
+      "sha256": "b35c3fc2f2d607782bcac01367f419a4a36d0fc48b2115ce6d17498343c3086e"
+    },
+    {
+      "path": "/usr/share/fonts/opentype/urw-base35/NimbusSansNarrow-Regular.otf",
+      "family": "Nimbus Sans Narrow",
+      "sha256": "0111cf7c05377c4f1685d37bfa8b3edd2033278122f69e0a9803a8514e352b99"
+    },
+    {
+      "path": "/usr/share/fonts/opentype/urw-base35/URWBookman-Demi.otf",
+      "family": "URW Bookman",
+      "sha256": "ab8b2fe57cbea9783c6179188dc013c76cfc5717c22cf59bbf3016ef2d7d93ee"
+    },
+    {
+      "path": "/usr/share/fonts/truetype/liberation/LiberationSerif-Italic.ttf",
+      "family": "Liberation Serif",
+      "sha256": "2d826fdde37518f7393052764703fc8ec120ef1e19ba49b50fcc6b6186b8aa78"
+    },
+    {
+      "path": "/usr/share/fonts/type1/urw-base35/URWBookman-Demi.t1",
+      "family": "URW Bookman",
+      "sha256": "baee9214653525ad01de0bc326e3c11b7826c51567336619517d50eab313e37b"
+    },
+    {
+      "path": "/usr/share/fonts/type1/gsfonts/c059033l.pfb",
+      "family": "Century Schoolbook L",
+      "sha256": "2def00a5fb56aeb9e67bb1536eff45e19a898a63510a0104d12e1cd579c7bbc9"
+    },
+    {
+      "path": "/usr/share/fonts/X11/Type1/c0632bt_.pfb",
+      "family": "Bitstream Charter",
+      "sha256": "c50fd6e717599f306b8b3261d309c56849f4366771c1983c875eabf46bc2b956"
+    },
+    {
+      "path": "/usr/share/fonts/truetype/dejavu/DejaVuSansCondensed-BoldOblique.ttf",
+      "family": "DejaVu Sans,DejaVu Sans Condensed",
+      "sha256": "7f2943cfb636e25f277f6bcc4601ddb1440b921bd541e295f0186156124ebb0f"
+    },
+    {
+      "path": "/usr/share/fonts/opentype/ipafont-gothic/ipag.ttf",
+      "family": "IPAGothic,IPA\u30b4\u30b7\u30c3\u30af",
+      "sha256": "503af4a8b84d1079b8e2e358dc7f7a7fb8cb7a1f212f35eaef6782dbfc75a55e"
+    },
+    {
+      "path": "/usr/share/fonts/type1/gsfonts/s050000l.pfb",
+      "family": "Standard Symbols L",
+      "sha256": "2038021a7b6330936fea8562232b48796968fc913c1fd952d29e23bb1fdc891e"
+    },
+    {
+      "path": "/usr/share/fonts/truetype/dejavu/DejaVuSerifCondensed.ttf",
+      "family": "DejaVu Serif,DejaVu Serif Condensed",
+      "sha256": "28a88960a891d76e34b5da90efa86810f1a6706ebd2af3d34265c56314a830fd"
+    },
+    {
+      "path": "/usr/share/fonts/opentype/urw-base35/C059-Roman.otf",
+      "family": "C059",
+      "sha256": "e00cc7b88f0cf25ae43f0e48de39d0043fe042b55719a3ac32669ab3369542ec"
+    },
+    {
+      "path": "/usr/share/fonts/truetype/dejavu/DejaVuSerif-BoldItalic.ttf",
+      "family": "DejaVu Serif",
+      "sha256": "a53a60ed4e1909d5304edd97c1f81855f571aa7d4a7ae3e726036b15823d6759"
+    },
+    {
+      "path": "/usr/share/fonts/truetype/liberation/LiberationSansNarrow-Italic.ttf",
+      "family": "Liberation Sans Narrow",
+      "sha256": "d2ccedca7af52a9b4896210c6409c6ff216af9f51c3fa104a9486c9d5748a42e"
+    },
+    {
+      "path": "/usr/share/fonts/opentype/urw-base35/URWGothic-Book.otf",
+      "family": "URW Gothic",
+      "sha256": "04318316cee29950805110c9c8949eea189ef5575132881f4d4d7e03e5299903"
+    },
+    {
+      "path": "/usr/share/fonts/opentype/urw-base35/P052-Italic.otf",
+      "family": "P052",
+      "sha256": "1feac6055211cf5c6c812c026e398195070f174064cc4d390f0db01647443b0e"
+    },
+    {
+      "path": "/usr/share/fonts/opentype/urw-base35/URWGothic-Demi.otf",
+      "family": "URW Gothic",
+      "sha256": "5b009410cf5231dcb1e45b155c1afedcfc63d82042fd8c414d0dd7705c9fbbae"
+    },
+    {
+      "path": "/usr/share/fonts/truetype/liberation2/LiberationSerif-Bold.ttf",
+      "family": "Liberation Serif",
+      "sha256": "446a4421f297698427170fd7db20e59169a4188baaaf940e9bea58af6341a723"
+    },
+    {
+      "path": "/usr/share/fonts/truetype/dejavu/DejaVuSerifCondensed-Bold.ttf",
+      "family": "DejaVu Serif,DejaVu Serif Condensed",
+      "sha256": "44394fc4e9f348221199b734659d284b1b561369ba9fd82e2645bfbc6936c85a"
+    },
+    {
+      "path": "/usr/share/fonts/truetype/freefont/FreeMono.ttf",
+      "family": "FreeMono",
+      "sha256": "0d9f1656d83b18d53b645533037f154850744467a0d0e1d31c892bb79a978c3b"
+    },
+    {
+      "path": "/usr/share/fonts/type1/gsfonts/n022003l.pfb",
+      "family": "Nimbus Mono L",
+      "sha256": "325edab0bcd1050f2c9f51391f9ee87c6d376e69b9f9a2d42cb8ae0a8276d634"
+    },
+    {
+      "path": "/usr/share/fonts/opentype/urw-base35/NimbusRoman-Regular.otf",
+      "family": "Nimbus Roman",
+      "sha256": "fd41669443616a7ae890c42e53a58f47fa24a940fd1e367acaff665cf5b6e9d8"
+    },
+    {
+      "path": "/usr/share/fonts/truetype/liberation/LiberationMono-Regular.ttf",
+      "family": "Liberation Mono",
+      "sha256": "babd36837e644f08e6ba09b69feb770fbeba9e4611a619e5471fb8dbc132d42c"
+    },
+    {
+      "path": "/usr/share/fonts/truetype/droid/DroidSansFallbackFull.ttf",
+      "family": "Droid Sans Fallback",
+      "sha256": "acb6440a713d880a13a21b468ba7cd43f5a2b2934972e51be791c880730777b8"
+    },
+    {
+      "path": "/usr/share/fonts/type1/urw-base35/NimbusMonoPS-Italic.t1",
+      "family": "Nimbus Mono PS",
+      "sha256": "0db4cd31b146794a931de48ca15f8bad3252ad744deb651a582f75af4c7ae8df"
+    },
+    {
+      "path": "/usr/share/fonts/opentype/urw-base35/P052-Roman.otf",
+      "family": "P052",
+      "sha256": "f054a7389d8d0e9f4c5f7b4c21feb7e2b14bec8004a1e92778a78d149524eea9"
+    },
+    {
+      "path": "/usr/share/fonts/opentype/urw-base35/URWBookman-Light.otf",
+      "family": "URW Bookman",
+      "sha256": "7b1bc8e6a16cef53785ce03d4848f8971f3ba38cd9e266e4786a50e08bd9235b"
+    },
+    {
+      "path": "/usr/share/fonts/type1/gsfonts/n022024l.pfb",
+      "family": "Nimbus Mono L",
+      "sha256": "9260057eef5c2f2b723ab6bad017c7962e19c363ab45a35fa007a553436bed9c"
+    },
+    {
+      "path": "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
+      "family": "DejaVu Sans",
+      "sha256": "690243adfefe0ce154b547db6205794bd30ac4277275179517a90994f4980648"
+    },
+    {
+      "path": "/usr/share/fonts/type1/gsfonts/n019003l.pfb",
+      "family": "Nimbus Sans L",
+      "sha256": "cba3127299addab69e12b5ff07955b4c065dd0e631a6736616cd3423aa0be6cd"
+    },
+    {
+      "path": "/usr/share/fonts/type1/gsfonts/n022023l.pfb",
+      "family": "Nimbus Mono L",
+      "sha256": "b80465913e28ba77c2745b2a890f20f769dac45f60d1edbb1b392c2ba38ad344"
+    },
+    {
+      "path": "/usr/share/fonts/type1/gsfonts/c059016l.pfb",
+      "family": "Century Schoolbook L",
+      "sha256": "1c8b6234cfb14703a33fdb8181c8c0c64d09180edddd37dc1594c0473425d994"
+    },
+    {
+      "path": "/usr/share/fonts/type1/urw-base35/C059-BdIta.t1",
+      "family": "C059",
+      "sha256": "f7aafd96bbb8ef07792d33302fb4905bfe7a47888b08782d95f6f1b8a388f5ee"
+    },
+    {
+      "path": "/usr/share/fonts/X11/Type1/c0633bt_.pfb",
+      "family": "Bitstream Charter",
+      "sha256": "3e0c9ed37732c1ebcbed4e582fd70f5673ca415161396276097eca1cda87104b"
+    },
+    {
+      "path": "/usr/share/fonts/truetype/liberation2/LiberationSerif-Italic.ttf",
+      "family": "Liberation Serif",
+      "sha256": "c1830c433ab41379f1139fac388989d37c9f08c81e1bd643efdcc7946db30753"
+    },
+    {
+      "path": "/usr/share/fonts/opentype/urw-base35/NimbusSansNarrow-Bold.otf",
+      "family": "Nimbus Sans Narrow",
+      "sha256": "6d7cec07f5a9035e208532dab35a51312aef4a7f26eb524dd614c9fcd97c3264"
+    },
+    {
+      "path": "/usr/share/fonts/opentype/urw-base35/StandardSymbolsPS.otf",
+      "family": "Standard Symbols PS",
+      "sha256": "df570efda2df425dbfc004e4e5f77c55ca1b47f8ff28ad60dfad0fccf422b0bd"
+    },
+    {
+      "path": "/usr/share/fonts/type1/urw-base35/P052-BoldItalic.t1",
+      "family": "P052",
+      "sha256": "557c1aad252d91a3ae4a19acf18277657cb34cd02caead1ea1d686961678cfd8"
+    },
+    {
+      "path": "/usr/share/fonts/type1/urw-base35/NimbusSansNarrow-Oblique.t1",
+      "family": "Nimbus Sans Narrow",
+      "sha256": "eb92b8ab971fe2b53882b05948127940f23c3003b6f6f3f7bb25d6ed226a652e"
+    },
+    {
+      "path": "/usr/share/fonts/opentype/urw-base35/URWGothic-DemiOblique.otf",
+      "family": "URW Gothic",
+      "sha256": "d57abaa6d40718cfbf735ad50080d0b095e7194e451992e02786a7c0113db35c"
+    },
+    {
+      "path": "/usr/share/fonts/truetype/dejavu/DejaVuSansMono-Bold.ttf",
+      "family": "DejaVu Sans Mono",
+      "sha256": "f8aa70b5d4210d77624f5b5b5cf094fadf9fd019caf5b528fa5af42fc4ac43a5"
+    },
+    {
+      "path": "/usr/share/fonts/type1/gsfonts/b018015l.pfb",
+      "family": "URW Bookman L",
+      "sha256": "24381d4fc06061b198c7ae188aa7a16dddb1c7d5f6b03b255bb9e7db9ed282f3"
+    },
+    {
+      "path": "/usr/share/fonts/X11/Type1/c0583bt_.pfb",
+      "family": "Courier 10 Pitch",
+      "sha256": "708bbc1a259fbdf4f8c0fde683dd604f1e0677a72078567d70328f9a428248b7"
+    },
+    {
+      "path": "/usr/share/fonts/type1/gsfonts/n019044l.pfb",
+      "family": "Nimbus Sans L",
+      "sha256": "2afcbe8a8a279c1b1553c51fc8381e98e7c6d4710fb3aad8d913a8e1aa686b09"
+    },
+    {
+      "path": "/usr/share/fonts/truetype/fonts-japanese-gothic.ttf",
+      "family": "IPAGothic,IPA\u30b4\u30b7\u30c3\u30af",
+      "sha256": "503af4a8b84d1079b8e2e358dc7f7a7fb8cb7a1f212f35eaef6782dbfc75a55e"
+    },
+    {
+      "path": "/usr/share/fonts/X11/Type1/c0582bt_.pfb",
+      "family": "Courier 10 Pitch",
+      "sha256": "9ecc1d370c5ee96c8b58d144d92a9fbeb416e2a33746f4ef86ed4e7490389dc6"
+    },
+    {
+      "path": "/usr/share/fonts/type1/urw-base35/NimbusRoman-BoldItalic.t1",
+      "family": "Nimbus Roman",
+      "sha256": "4a305bcf1950e2db6bb03ed68715a74930d00d630661d6e0c03375b3cc983888"
+    },
+    {
+      "path": "/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf",
+      "family": "DejaVu Serif",
+      "sha256": "f81ce497906182460f9a4beb89bec7c1265af2182f8110c25821dfc88486942e"
+    },
+    {
+      "path": "/usr/share/fonts/truetype/liberation/LiberationSerif-Bold.ttf",
+      "family": "Liberation Serif",
+      "sha256": "cfbe3d2edd46ae844b7eb95012f9274776801873e27b2230bbf751645f011888"
+    },
+    {
+      "path": "/usr/share/fonts/truetype/dejavu/DejaVuSerif.ttf",
+      "family": "DejaVu Serif",
+      "sha256": "3731a19f2b50d86d81dd1a1effcd81492ed1fa44f6ea904792dd98fdae9b3dfe"
+    },
+    {
+      "path": "/usr/share/fonts/truetype/dejavu/DejaVuSerif-Italic.ttf",
+      "family": "DejaVu Serif",
+      "sha256": "cffc8590085abac828360879ae449e5715424cd1e1a7b7b304b7ad08211971b8"
+    },
+    {
+      "path": "/usr/share/fonts/type1/gsfonts/n019064l.pfb",
+      "family": "Nimbus Sans L",
+      "sha256": "f463a48e87312e9c779d16f756b800bb14463da652df793b9d8b36ca48fd5651"
+    },
+    {
+      "path": "/usr/share/fonts/type1/gsfonts/n021003l.pfb",
+      "family": "Nimbus Roman No9 L",
+      "sha256": "b0e9f8bc0908d2c22a2305250e1cfce8080e4e2eed12287cf78bed2587fa6d5c"
+    },
+    {
+      "path": "/usr/share/fonts/truetype/freefont/FreeMonoOblique.ttf",
+      "family": "FreeMono",
+      "sha256": "a35e9c9a984728d19ff1ce620974039d3acc398f8f5ea9378c9e7c0e1f51c57a"
+    },
+    {
+      "path": "/usr/share/fonts/opentype/urw-base35/NimbusSansNarrow-BoldOblique.otf",
+      "family": "Nimbus Sans Narrow",
+      "sha256": "3cefbe4a602a08a0400798fc4aba2d48f7b7e05fa6ed54c2009d68adc6eccef9"
+    },
+    {
+      "path": "/usr/share/fonts/type1/urw-base35/NimbusSans-Regular.t1",
+      "family": "Nimbus Sans",
+      "sha256": "779a9c820bbe8b470d36e77bcf949eef7bf1b889184274ba0f51da4c8c883cfa"
+    },
+    {
+      "path": "/usr/share/fonts/truetype/dejavu/DejaVuSansMono-BoldOblique.ttf",
+      "family": "DejaVu Sans Mono",
+      "sha256": "166f485cb39da15fb04de913e7572a76739ba9580a78ef876f97b593e42fd376"
+    },
+    {
+      "path": "/usr/share/fonts/type1/urw-base35/C059-Italic.t1",
+      "family": "C059",
+      "sha256": "304c523c14d49e90733a73c301055377a0176d4b5b087b6fd2ef74d723348fe2"
+    },
+    {
+      "path": "/usr/share/fonts/truetype/liberation2/LiberationMono-BoldItalic.ttf",
+      "family": "Liberation Mono",
+      "sha256": "f9f61b3d7f06f2f3f79faa961d77395cf35ade72cdec8521d7e60397194774da"
+    },
+    {
+      "path": "/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf",
+      "family": "Noto Color Emoji",
+      "sha256": "0f03293ecdd10b8956fecc084f96aff7adbe8692b93e89629a60a7dea7e34e60"
+    },
+    {
+      "path": "/usr/share/fonts/type1/gsfonts/n019063l.pfb",
+      "family": "Nimbus Sans L",
+      "sha256": "ff7f1d66f4a3121320fdb93ed2710704fc7060f93a13cdff76afc808443834a8"
+    },
+    {
+      "path": "/usr/share/fonts/truetype/liberation2/LiberationSans-BoldItalic.ttf",
+      "family": "Liberation Sans",
+      "sha256": "15c1068175252e4adee6d3721bf74064ffe437f679d9dbaeacd03fa7711a041b"
+    },
+    {
+      "path": "/usr/share/fonts/type1/gsfonts/d050000l.pfb",
+      "family": "Dingbats",
+      "sha256": "1ed716566691399aaee420b07fb18ce0affbd883091862c68184997a8d6f1a7a"
+    },
+    {
+      "path": "/usr/share/fonts/type1/gsfonts/c059036l.pfb",
+      "family": "Century Schoolbook L",
+      "sha256": "9a118f78b168a990dbff4788f0fcac33f876d771c06f61682c5c29165d8673be"
+    },
+    {
+      "path": "/usr/share/fonts/opentype/urw-base35/C059-Italic.otf",
+      "family": "C059",
+      "sha256": "77852deabd3a84f7d0213932239de522410309374c2255ccbd510f01dc7c6e80"
+    },
+    {
+      "path": "/usr/share/fonts/opentype/tlwg/Loma-Bold.otf",
+      "family": "Loma",
+      "sha256": "16f3cdd73f47abf8bde2aafd9569b36388f6ae388e98088a77c3312fbaa98b80"
+    },
+    {
+      "path": "/usr/share/fonts/truetype/freefont/FreeSans.ttf",
+      "family": "FreeSans",
+      "sha256": "b59dd5eeab73f77897ae0144a6b443a004efa6a90a5e1a5b550ea28978cd38e8"
+    },
+    {
+      "path": "/usr/share/fonts/truetype/freefont/FreeMonoBold.ttf",
+      "family": "FreeMono",
+      "sha256": "62bba3f065aa01592ffa418af014cfe44c0e92dda940a1e10c4e57e31182cb6b"
+    },
+    {
+      "path": "/usr/share/fonts/opentype/urw-base35/NimbusMonoPS-BoldItalic.otf",
+      "family": "Nimbus Mono PS",
+      "sha256": "a67ed9e364c933c79fc3ce88e17a0265334697c184b065407e754d43cbbf6d0a"
+    },
+    {
+      "path": "/usr/share/fonts/type1/gsfonts/b018012l.pfb",
+      "family": "URW Bookman L",
+      "sha256": "01166ac8ca4bc38dc150102a72d70ca9e779a5ae03b17f6db50b3c97cfbf33e0"
+    },
+    {
+      "path": "/usr/share/fonts/opentype/urw-base35/NimbusSans-Italic.otf",
+      "family": "Nimbus Sans",
+      "sha256": "7b0bef5686aa58c0fd0f0d01beeae56664208490e30ca6a25431281c9a0c6402"
+    },
+    {
+      "path": "/usr/share/fonts/type1/urw-base35/NimbusSansNarrow-Regular.t1",
+      "family": "Nimbus Sans Narrow",
+      "sha256": "77561ac22852f0c289012e3e8578ff56afe016d3bcae05a33562369cb675127f"
+    },
+    {
+      "path": "/usr/share/fonts/truetype/unifont/unifont_upper.ttf",
+      "family": "Unifont Upper",
+      "sha256": "1ebed621e676fe80aa2fd7cc5806a1916b19331dfae3b2ea4c3a76a21bdea614"
+    },
+    {
+      "path": "/usr/share/fonts/X11/Type1/c0648bt_.pfb",
+      "family": "Bitstream Charter",
+      "sha256": "8ac5bad34cad9b59b087eebfaf9087c16901b0761f7f9cc538f2f65567fc3959"
+    },
+    {
+      "path": "/usr/share/fonts/type1/gsfonts/n022004l.pfb",
+      "family": "Nimbus Mono L",
+      "sha256": "2843df35e798570ab0d5fd3a6bf0741abc73d79ee56e3936025d96cc13ca7dee"
+    },
+    {
+      "path": "/usr/share/fonts/truetype/freefont/FreeSerifItalic.ttf",
+      "family": "FreeSerif",
+      "sha256": "2d51e1e4d7da0286cfb63b805f2d1b1ac66c0df52651b234dd2125ba8d1efe07"
+    },
+    {
+      "path": "/usr/share/fonts/type1/urw-base35/NimbusRoman-Bold.t1",
+      "family": "Nimbus Roman",
+      "sha256": "4d31149fe14fb8fb9f84f8c6171eb90a654b6f7c4db8213a6e501b32e712e290"
+    },
+    {
+      "path": "/usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf",
+      "family": "DejaVu Sans Mono",
+      "sha256": "39c29931201f08dd89fdba4129c76288e6baeecf7c94fe4f6a757f2b50718b1b"
+    },
+    {
+      "path": "/usr/share/fonts/truetype/liberation2/LiberationSans-Italic.ttf",
+      "family": "Liberation Sans",
+      "sha256": "01f559e5c501d3d5777647c6a92b3ff37a4523bcf4f3b6e97ae052af567618b1"
+    },
+    {
+      "path": "/usr/share/fonts/type1/urw-base35/NimbusSansNarrow-Bold.t1",
+      "family": "Nimbus Sans Narrow",
+      "sha256": "a383bbf4d6f8887a8ccda9e5ad2d6b2b6353c0620f4a29f49b27d68177d84ee2"
+    },
+    {
+      "path": "/usr/share/fonts/truetype/dejavu/DejaVuSerifCondensed-BoldItalic.ttf",
+      "family": "DejaVu Serif,DejaVu Serif Condensed",
+      "sha256": "be3d357607395d7bb16a8c150e38abd32773e11325c3fbef5db504aab8c8f59c"
+    },
+    {
+      "path": "/usr/share/fonts/opentype/urw-base35/NimbusRoman-Bold.otf",
+      "family": "Nimbus Roman",
+      "sha256": "e0ad81923bc6d85d5426f796217c87963ca1ae3c65e22c87a25b6c6353de299e"
+    },
+    {
+      "path": "/usr/share/fonts/truetype/dejavu/DejaVuSansCondensed-Oblique.ttf",
+      "family": "DejaVu Sans,DejaVu Sans Condensed",
+      "sha256": "ec22a31e4d30b2fe16e38f67d4923f787a350ca4ab624478cbbd2445b63b84fc"
+    },
+    {
+      "path": "/usr/share/fonts/opentype/urw-base35/C059-BdIta.otf",
+      "family": "C059",
+      "sha256": "60d0ab6a22e4018b1232806d98f4015e04f9a0a569db7a169c40d55e2a9f6252"
+    },
+    {
+      "path": "/usr/share/fonts/truetype/freefont/FreeSansBold.ttf",
+      "family": "FreeSans",
+      "sha256": "4ddd82b3b556e843c233a47d0afa22b11e21b888dd53a7f8d535de8dec188059"
+    },
+    {
+      "path": "/usr/share/fonts/truetype/dejavu/DejaVuSansCondensed.ttf",
+      "family": "DejaVu Sans,DejaVu Sans Condensed",
+      "sha256": "2449fc0ce1d47a2a5f8378150b0588c3f36f7c13de5ae1f46347707fbc40d735"
+    },
+    {
+      "path": "/usr/share/fonts/opentype/urw-base35/NimbusMonoPS-Bold.otf",
+      "family": "Nimbus Mono PS",
+      "sha256": "f036d05d2168c7f71cb11d31e81d11133f3d09711e24ebde19d08a24842384d5"
+    },
+    {
+      "path": "/usr/share/fonts/truetype/dejavu/DejaVuSansMono-Oblique.ttf",
+      "family": "DejaVu Sans Mono",
+      "sha256": "6df35684aa7ed7060354c946464d6e047a957d307c3aef4c7bc87aee9e33d729"
+    },
+    {
+      "path": "/usr/share/fonts/type1/gsfonts/n019043l.pfb",
+      "family": "Nimbus Sans L",
+      "sha256": "6dd6f7c1e0c047b10062ac4ddd133981a062693ba7a86bd91d1feee41b717dda"
+    },
+    {
+      "path": "/usr/share/fonts/opentype/urw-base35/Z003-MediumItalic.otf",
+      "family": "Z003",
+      "sha256": "a04947e59fc9339ea3c4b34c31fd46764f22af7512afc2c074ce190e79ed7a09"
+    },
+    {
+      "path": "/usr/share/fonts/truetype/liberation/LiberationMono-Bold.ttf",
+      "family": "Liberation Mono",
+      "sha256": "410af69b6297b7cf6d20dd004004bd1bdb46460a60f9fef69b04169f4ff09660"
+    },
+    {
+      "path": "/usr/share/fonts/opentype/urw-base35/C059-Bold.otf",
+      "family": "C059",
+      "sha256": "75dea10068264324522e7b96612083582eee0158eb728fa9c219279890f33e26"
+    },
+    {
+      "path": "/usr/share/fonts/X11/Type1/c0649bt_.pfb",
+      "family": "Bitstream Charter",
+      "sha256": "0c3e189c6a52401c62c9fcde32f453a4dc95836d8c6e03fe8908100d854f3a83"
+    },
+    {
+      "path": "/usr/share/fonts/truetype/baskerville/GFSBaskerville.otf",
+      "family": "GFS Baskerville",
+      "sha256": "cd588ca6f0c084bab6aa52241b2987c9333248668dbfb08ef208e3003dfabc80"
+    },
+    {
+      "path": "/usr/share/fonts/type1/gsfonts/a010035l.pfb",
+      "family": "URW Gothic L",
+      "sha256": "31d00902fe9d244d4449c68eb1ac6033c1968a344bcfa4b1a1b14c2f26144e71"
+    },
+    {
+      "path": "/usr/share/fonts/truetype/dejavu/DejaVuSans-Oblique.ttf",
+      "family": "DejaVu Sans",
+      "sha256": "407e832b067328af32a4941b1fc96be1affb88a2727cb8a95c752c310018217a"
+    },
+    {
+      "path": "/usr/share/fonts/type1/urw-base35/NimbusSans-Bold.t1",
+      "family": "Nimbus Sans",
+      "sha256": "ebf5ba685a44a194cc61ba3e34a1bf4718980871e5b72304ba9633411c7d6391"
+    },
+    {
+      "path": "/usr/share/fonts/truetype/liberation2/LiberationSerif-BoldItalic.ttf",
+      "family": "Liberation Serif",
+      "sha256": "36dd6965be8915f6d7efb259757f1f7546a7c6f72c53a20bbe4ae7092f2cd558"
+    }
+  ],
+  "coverage": "Font names and bytes verified; glyph coverage not exhaustively tested."
+}

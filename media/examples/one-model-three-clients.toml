@@ -1,0 +1,28 @@
+# A real upstream Chat Completions service reachable from Linux.
+# Set VCBENCH_MODEL, VCBENCH_ENDPOINT (full /v1/chat/completions URL) and VCBENCH_API_KEY.
+output = "runs"
+[api]
+endpoint_kind = "relay"
+wire = "chat"
+endpoint_env = "VCBENCH_ENDPOINT"
+key_env = "VCBENCH_API_KEY"
+model_env = "VCBENCH_MODEL"
+max_tokens = 65536
+timeout = 330
+[codex]
+model_env = "VCBENCH_MODEL"
+# No CLI wall-clock cap for tool-assisted video generation.
+# Add timeout only when intentionally defining a explicit experiment limit.
+[codex.chat_api]
+endpoint_env = "VCBENCH_ENDPOINT"
+key_env = "VCBENCH_API_KEY"
+max_tokens = 65536
+timeout = 330
+[claude]
+model_env = "VCBENCH_MODEL"
+timeout = 480
+[claude.chat_api]
+endpoint_env = "VCBENCH_ENDPOINT"
+key_env = "VCBENCH_API_KEY"
+max_tokens = 65536
+timeout = 330

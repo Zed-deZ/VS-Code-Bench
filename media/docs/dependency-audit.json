@@ -1,0 +1,329 @@
+{
+  "schema": 1,
+  "version": "0.4.0",
+  "scope": {
+    "image": 539,
+    "video-generation": 1260,
+    "video-editing": 500
+  },
+  "inputs": {
+    "verified": {
+      "image": 539,
+      "video-generation": 1260,
+      "video-editing": 500
+    },
+    "errors": []
+  },
+  "render_dependencies": {
+    "image": {
+      "status": "ready",
+      "backends": [
+        "svg",
+        "pil",
+        "blender"
+      ],
+      "scope": "Executable, resvg import and OS isolation preflight; not a task render"
+    },
+    "video": {
+      "status": "ready",
+      "versions": {
+        "Pillow": "12.3.0",
+        "numpy": "2.2.6",
+        "opencv-python": "5.0.0.93",
+        "python": "3.10.12",
+        "node": "22.22.0",
+        "ffmpeg": "4.4.2",
+        "ffprobe": "4.4.2",
+        "chromium": "148.0.7778.96",
+        "blender": "4.5.14",
+        "remotion": "4.0.532",
+        "@remotion/cli": "4.0.532",
+        "@remotion/renderer": "4.0.532",
+        "react": "19.2.0",
+        "react-dom": "19.2.0",
+        "puppeteer-core": "25.11.0",
+        "p5": "2.3.3",
+        "p5.brush": "2.2.3",
+        "three": "0.180.0",
+        "hyperframes": "0.8.114",
+        "gsap": "3.13.0",
+        "@remotion/three": "4.0.532",
+        "@react-three/fiber": "9.8.2"
+      },
+      "commands": {
+        "node": true,
+        "python": true,
+        "ffmpeg": true,
+        "ffprobe": true,
+        "chrome": true,
+        "remotion_cli": true,
+        "blender": true,
+        "hyperframes": true
+      },
+      "missing": []
+    }
+  },
+  "image_fixtures": [
+    {
+      "backend": "svg",
+      "status": "passed",
+      "sha256": "d10d25946536baeca44a1da54c484191e32764105fcbc7295ed4711840ccfd66",
+      "format": "PNG",
+      "size": [
+        128,
+        128
+      ],
+      "extrema": [
+        [
+          0,
+          255
+        ],
+        [
+          0,
+          255
+        ],
+        [
+          128,
+          255
+        ],
+        [
+          255,
+          255
+        ]
+      ]
+    },
+    {
+      "backend": "pil",
+      "status": "passed",
+      "sha256": "2b735fe476f9eb0105dc5fd4860d0c4c68b9149e4944ecadeb4edde1e613b469",
+      "format": "PNG",
+      "size": [
+        128,
+        128
+      ],
+      "extrema": [
+        [
+          0,
+          255
+        ],
+        [
+          0,
+          255
+        ],
+        [
+          255,
+          255
+        ],
+        [
+          255,
+          255
+        ]
+      ]
+    },
+    {
+      "backend": "blender",
+      "status": "passed",
+      "sha256": "1f72e197f9ec4d28e1eb54b8988f2d6985312e12f4986f5e70b493155d6f815e",
+      "format": "PNG",
+      "size": [
+        128,
+        128
+      ],
+      "extrema": [
+        [
+          0,
+          226
+        ],
+        [
+          0,
+          226
+        ],
+        [
+          0,
+          226
+        ],
+        [
+          255,
+          255
+        ]
+      ]
+    }
+  ],
+  "video_fixtures": [
+    {
+      "backend": "remotion-three",
+      "command": [
+        "node",
+        "/opt/node_modules/.bin/remotion",
+        "render",
+        "/work/index.jsx",
+        "main",
+        "/work/out.mp4",
+        "--browser-executable=/opt/chromium/chrome",
+        "--image-format=png",
+        "--pixel-format=yuv420p",
+        "--codec=h264",
+        "--concurrency=2",
+        "--gl=swangle"
+      ],
+      "exit": 0,
+      "status": "passed",
+      "image": "sha256:3eda40484a3aad65b4a464b406764c1b721a27a31d00184d2511590b43f6be94",
+      "streams": [
+        {
+          "codec_type": "video",
+          "codec_name": "h264",
+          "width": 320,
+          "height": 180,
+          "nb_read_frames": "24",
+          "r_frame_rate": "24/1",
+          "pix_fmt": "yuv420p"
+        }
+      ],
+      "sha256": "2b9fd645c8b7a199e62a3fcfc0bb78dd9ca79b341d1ebb659e563a5310abde54"
+    },
+    {
+      "backend": "blender",
+      "command": [
+        "blender",
+        "--background",
+        "--factory-startup",
+        "--threads",
+        "2",
+        "--python",
+        "/work/main.py"
+      ],
+      "exit": 0,
+      "status": "passed",
+      "image": "sha256:3eda40484a3aad65b4a464b406764c1b721a27a31d00184d2511590b43f6be94",
+      "size": [
+        320,
+        180
+      ],
+      "sha256": "4dbf9f24710b752173fa6f8a9e82e82f541894eabd69c05a5632eb91752e658a"
+    },
+    {
+      "backend": "opencv-audio",
+      "command": [
+        "python",
+        "/work/main.py"
+      ],
+      "exit": 0,
+      "status": "passed",
+      "image": "sha256:3eda40484a3aad65b4a464b406764c1b721a27a31d00184d2511590b43f6be94",
+      "streams": [
+        {
+          "codec_type": "video",
+          "codec_name": "h264",
+          "width": 320,
+          "height": 180,
+          "nb_read_frames": "24",
+          "r_frame_rate": "24/1",
+          "pix_fmt": "yuv420p"
+        },
+        {
+          "codec_type": "audio",
+          "codec_name": "aac",
+          "width": null,
+          "height": null,
+          "nb_read_frames": "47",
+          "r_frame_rate": "0/0",
+          "pix_fmt": null
+        }
+      ],
+      "sha256": "82acb3b4ef44135ab4d30eb05c7bcbea37470c9dcc30ee0d48eac16eef303e00"
+    },
+    {
+      "backend": "hyperframes-fixed",
+      "command": [
+        "hyperframes",
+        "render",
+        "/work",
+        "--output",
+        "/work/out.mp4",
+        "--fps",
+        "24",
+        "--workers",
+        "1",
+        "--quality",
+        "standard",
+        "--no-browser-gpu"
+      ],
+      "exit": 0,
+      "status": "passed",
+      "image": "sha256:3eda40484a3aad65b4a464b406764c1b721a27a31d00184d2511590b43f6be94",
+      "streams": [
+        {
+          "codec_type": "video",
+          "codec_name": "h264",
+          "width": 320,
+          "height": 180,
+          "nb_read_frames": "24",
+          "r_frame_rate": "24/1",
+          "pix_fmt": "yuv420p"
+        }
+      ],
+      "sha256": "9f4161cf0a1fe13d11a3dc47e0315eb3fd96e8cca3d2d7887fa23bcbc95cb495"
+    },
+    {
+      "backend": "p5-and-p5.brush",
+      "status": "passed",
+      "sha256": "8809da2876b2b45cf7627cabd66a2a8922b9786da9ca45cf30691ec8966062f4",
+      "verification": "offline Chromium WebGL drawing; PNG"
+    }
+  ],
+  "fixed_missing_dependencies": [
+    "Blender in video container",
+    "HyperFrames",
+    "GSAP",
+    "OpenCV in video container",
+    "@remotion/three",
+    "@react-three/fiber"
+  ],
+  "public_asset_network": {
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=File%3AExample.jpg",
+    "at": "2026-11-05T10:48:10.495389+00:00",
+    "healthy": false,
+    "error": "URLError: <urlopen error _ssl.c:990: The handshake operation timed out>"
+  },
+  "scoring_readiness": {
+    "image/arena_t2i_hard": "original source judge: Set [api].model",
+    "image/genai_bench": "missing original specialized evaluator configuration",
+    "image/geneval2": "missing original specialized evaluator configuration",
+    "image/genexam": "original source judge: Set [api].model",
+    "image/genpuzzle": "original source judge: Set [api].model",
+    "image/grade": "original source judge: Set [api].model",
+    "image/mmgr_image": "original source judge: Set [api].model",
+    "image/paintbench": "Bundled image scorer; requires reference images and PaintBench dependencies",
+    "image/qwen_image_bench": "missing original specialized evaluator configuration",
+    "image/risebench": "original source judge: Set [api].model",
+    "video-generation/evalcrafter": "Missing original evaluator deployment config: [scoring].generation_config",
+    "video-generation/vbench": "Missing original evaluator deployment config: [scoring].generation_config",
+    "video-generation/vbench2": "Missing original evaluator deployment config: [scoring].generation_config",
+    "video-generation/vmbench": "Missing original evaluator deployment config: [scoring].generation_config",
+    "video-generation/compbench": "Missing original evaluator deployment config: [scoring].generation_config",
+    "video-generation/oscbench": "Missing original evaluator deployment config: [scoring].generation_config",
+    "video-generation/tcbench": "Missing original evaluator deployment config: [scoring].generation_config",
+    "video-generation/phygenbench": "Missing original evaluator deployment config: [scoring].generation_config",
+    "video-generation/mmmc": "Missing original evaluator deployment config: [scoring].generation_config",
+    "video-generation/scivbench": "Missing original evaluator deployment config: [scoring].generation_config",
+    "video-generation/avgen": "Missing original evaluator deployment config: [scoring].generation_config",
+    "video-generation/conclvd": "Missing original evaluator deployment config: [scoring].generation_config",
+    "video-editing/FiVE-Bench": "Source program, weights or private bindings required; protocol five.md",
+    "video-editing/OmniEdit-Bench": "Source program, weights or private bindings required; protocol omniedit.md",
+    "video-editing/IVEBench": "Source program, weights or private bindings required; protocol ive.md",
+    "video-editing/AVE-Compass": "Source program, weights or private bindings required; protocol ave.md",
+    "video-editing/CoVEBench": "Source program, weights or private bindings required; protocol cove.md",
+    "video-editing/OpenVE-Bench": "Source program, weights or private bindings required; protocol openve.md",
+    "video-editing/VACE-Benchmark": "Source program, weights or private bindings required; protocol vace.md",
+    "video-editing/Agentic-VBench": "Source program, weights or private bindings required; protocol agentic.md",
+    "video-editing/BeyondMasks": "Source program, weights or private bindings required; protocol beyondmasks.md",
+    "video-editing/ViTeX-Bench": "Source program, weights or private bindings required; protocol vitex.md"
+  },
+  "all_source_scoring_ready": false,
+  "model_calls": 0,
+  "production_modified": false,
+  "uploaded": false,
+  "auxiliary_vision_models": "disabled by protocol, not an unanswered installation dependency",
+  "earlier_diagnostic_failures_preserved": true
+}

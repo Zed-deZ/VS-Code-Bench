@@ -1,0 +1,8 @@
+output = "runs"
+[api]
+endpoint_kind = "provider"
+wire = "messages"
+endpoint_env = "VCBENCH_ENDPOINT"
+key_env = "ANTHROPIC_API_KEY"
+model_env = "VCBENCH_MODEL"
+max_tokens = 4096

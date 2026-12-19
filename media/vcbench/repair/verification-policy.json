@@ -1,0 +1,18 @@
+{
+  "id": "fps-tolerance-v1",
+  "utc": "2026-11-09T05:44:14.922129+00:00",
+  "authorization": "这种是外部执行程序的问题是吧，我觉得没必要这么严格",
+  "relative_fps_error_max": "1/1000",
+  "cumulative_drift_in_expected_frames_max_exclusive": "1",
+  "strict_original_instruction_pattern": "\\bfps\\b|\\d\\s*fps\\b|\\bframes?\\s+per\\s+second\\b|\\bframe[ -]*rate\\b|\\btime[ -]*code\\b|\\bsynchroni\\w*\\b|\\bframe[ -]*(?:accurate|exact)\\b|精确.{0,8}帧|时间码|同步",
+  "applies_to": "offline-v2 pilot and full500, all models equally",
+  "preserve": [
+    "original request and answer",
+    "original execution",
+    "original strict technical evidence",
+    "original delivery revisions"
+  ],
+  "no_model_calls": true,
+  "no_model_code_execution": true,
+  "other_checks_unchanged": true
+}

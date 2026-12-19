@@ -1,0 +1,1402 @@
+{
+  "training/clean/ambush_6/frame_0001.png": {
+    "offset": 835238046,
+    "size": 678566,
+    "crc": 1800086532,
+    "plain_size": 680160,
+    "method": 8
+  },
+  "training/clean/ambush_6/frame_0002.png": {
+    "offset": 842070907,
+    "size": 660081,
+    "crc": 2861686354,
+    "plain_size": 661267,
+    "method": 8
+  },
+  "training/flow/ambush_6/frame_0001.flo": {
+    "offset": 2400205131,
+    "size": 3238193,
+    "crc": 3857632075,
+    "plain_size": 3571724,
+    "method": 8
+  },
+  "training/invalid/ambush_6/frame_0001.png": {
+    "offset": 3280643148,
+    "size": 842,
+    "crc": 920288342,
+    "plain_size": 1052,
+    "method": 8
+  },
+  "training/clean/alley_2/frame_0001.png": {
+    "offset": 702432861,
+    "size": 575510,
+    "crc": 97869603,
+    "plain_size": 575649,
+    "method": 8
+  },
+  "training/clean/alley_2/frame_0002.png": {
+    "offset": 675873636,
+    "size": 574921,
+    "crc": 2317284934,
+    "plain_size": 575104,
+    "method": 8
+  },
+  "training/flow/alley_2/frame_0001.flo": {
+    "offset": 475901772,
+    "size": 3271134,
+    "crc": 531126696,
+    "plain_size": 3571724,
+    "method": 8
+  },
+  "training/invalid/alley_2/frame_0001.png": {
+    "offset": 3281279795,
+    "size": 141,
+    "crc": 1699723856,
+    "plain_size": 548,
+    "method": 8
+  },
+  "training/clean/sleeping_1/frame_0001.png": {
+    "offset": 960193249,
+    "size": 603766,
+    "crc": 2734991218,
+    "plain_size": 604108,
+    "method": 8
+  },
+  "training/clean/sleeping_1/frame_0002.png": {
+    "offset": 983690488,
+    "size": 601289,
+    "crc": 2497370691,
+    "plain_size": 601595,
+    "method": 8
+  },
+  "training/flow/sleeping_1/frame_0001.flo": {
+    "offset": 2762704877,
+    "size": 3196132,
+    "crc": 3157102970,
+    "plain_size": 3571724,
+    "method": 8
+  },
+  "training/invalid/sleeping_1/frame_0001.png": {
+    "offset": 3280970082,
+    "size": 81,
+    "crc": 3844099362,
+    "plain_size": 513,
+    "method": 8
+  },
+  "training/clean/bandage_1/frame_0001.png": {
+    "offset": 1047630234,
+    "size": 743878,
+    "crc": 3509352050,
+    "plain_size": 744592,
+    "method": 8
+  },
+  "training/clean/bandage_1/frame_0002.png": {
+    "offset": 1060206405,
+    "size": 739388,
+    "crc": 2547644906,
+    "plain_size": 740116,
+    "method": 8
+  },
+  "training/flow/bandage_1/frame_0001.flo": {
+    "offset": 1673777607,
+    "size": 1880325,
+    "crc": 2629061111,
+    "plain_size": 3571724,
+    "method": 8
+  },
+  "training/invalid/bandage_1/frame_0001.png": {
+    "offset": 3281139157,
+    "size": 489,
+    "crc": 3029034872,
+    "plain_size": 775,
+    "method": 8
+  },
+  "training/clean/ambush_4/frame_0001.png": {
+    "offset": 1004203744,
+    "size": 413077,
+    "crc": 411488222,
+    "plain_size": 414168,
+    "method": 8
+  },
+  "training/clean/ambush_4/frame_0002.png": {
+    "offset": 988646891,
+    "size": 422351,
+    "crc": 2453978553,
+    "plain_size": 423469,
+    "method": 8
+  },
+  "training/flow/ambush_4/frame_0001.flo": {
+    "offset": 904732808,
+    "size": 3003447,
+    "crc": 2918122074,
+    "plain_size": 3571724,
+    "method": 8
+  },
+  "training/invalid/ambush_4/frame_0001.png": {
+    "offset": 3281428399,
+    "size": 81,
+    "crc": 3844099362,
+    "plain_size": 513,
+    "method": 8
+  },
+  "training/clean/cave_2/frame_0001.png": {
+    "offset": 1133561838,
+    "size": 665371,
+    "crc": 2320796391,
+    "plain_size": 666300,
+    "method": 8
+  },
+  "training/clean/cave_2/frame_0002.png": {
+    "offset": 1120905091,
+    "size": 665332,
+    "crc": 2120648426,
+    "plain_size": 666141,
+    "method": 8
+  },
+  "training/flow/cave_2/frame_0001.flo": {
+    "offset": 191906966,
+    "size": 3141620,
+    "crc": 612426641,
+    "plain_size": 3571724,
+    "method": 8
+  },
+  "training/invalid/cave_2/frame_0001.png": {
+    "offset": 3281026464,
+    "size": 531,
+    "crc": 3676256134,
+    "plain_size": 826,
+    "method": 8
+  },
+  "training/clean/temple_2/frame_0001.png": {
+    "offset": 1225461082,
+    "size": 519649,
+    "crc": 758161290,
+    "plain_size": 519678,
+    "method": 8
+  },
+  "training/clean/temple_2/frame_0002.png": {
+    "offset": 1229787229,
+    "size": 524771,
+    "crc": 3334117816,
+    "plain_size": 524795,
+    "method": 8
+  },
+  "training/flow/temple_2/frame_0001.flo": {
+    "offset": 19574522,
+    "size": 3218464,
+    "crc": 1582259117,
+    "plain_size": 3571724,
+    "method": 8
+  },
+  "training/invalid/temple_2/frame_0001.png": {
+    "offset": 3281227546,
+    "size": 1608,
+    "crc": 849437117,
+    "plain_size": 1782,
+    "method": 8
+  },
+  "training/clean/mountain_1/frame_0001.png": {
+    "offset": 721479559,
+    "size": 485408,
+    "crc": 2617872124,
+    "plain_size": 485374,
+    "method": 8
+  },
+  "training/clean/mountain_1/frame_0002.png": {
+    "offset": 737472663,
+    "size": 484146,
+    "crc": 1810880162,
+    "plain_size": 484071,
+    "method": 8
+  },
+  "training/flow/mountain_1/frame_0001.flo": {
+    "offset": 1071519775,
+    "size": 3236342,
+    "crc": 4294584508,
+    "plain_size": 3571724,
+    "method": 8
+  },
+  "training/invalid/mountain_1/frame_0001.png": {
+    "offset": 3281580168,
+    "size": 358,
+    "crc": 3568027307,
+    "plain_size": 688,
+    "method": 8
+  },
+  "training/clean/shaman_2/frame_0001.png": {
+    "offset": 1016524203,
+    "size": 563735,
+    "crc": 1853025735,
+    "plain_size": 563896,
+    "method": 8
+  },
+  "training/clean/shaman_2/frame_0002.png": {
+    "offset": 1019946503,
+    "size": 562676,
+    "crc": 4223915269,
+    "plain_size": 562809,
+    "method": 8
+  },
+  "training/flow/shaman_2/frame_0001.flo": {
+    "offset": 809807237,
+    "size": 2201308,
+    "crc": 2483928858,
+    "plain_size": 3571724,
+    "method": 8
+  },
+  "training/invalid/shaman_2/frame_0001.png": {
+    "offset": 3281331948,
+    "size": 709,
+    "crc": 2888066147,
+    "plain_size": 933,
+    "method": 8
+  },
+  "training/clean/shaman_3/frame_0001.png": {
+    "offset": 631173104,
+    "size": 633688,
+    "crc": 131789444,
+    "plain_size": 633672,
+    "method": 8
+  },
+  "training/clean/shaman_3/frame_0002.png": {
+    "offset": 635126578,
+    "size": 631963,
+    "crc": 3110860858,
+    "plain_size": 631917,
+    "method": 8
+  },
+  "training/flow/shaman_3/frame_0001.flo": {
+    "offset": 3057157757,
+    "size": 3240934,
+    "crc": 1093929944,
+    "plain_size": 3571724,
+    "method": 8
+  },
+  "training/invalid/shaman_3/frame_0001.png": {
+    "offset": 3280960486,
+    "size": 81,
+    "crc": 3844099362,
+    "plain_size": 513,
+    "method": 8
+  },
+  "training/clean/alley_1/frame_0001.png": {
+    "offset": 893034932,
+    "size": 644598,
+    "crc": 2644433189,
+    "plain_size": 645250,
+    "method": 8
+  },
+  "training/clean/alley_1/frame_0002.png": {
+    "offset": 871980289,
+    "size": 646400,
+    "crc": 1203718702,
+    "plain_size": 647073,
+    "method": 8
+  },
+  "training/flow/alley_1/frame_0001.flo": {
+    "offset": 1393329903,
+    "size": 3191799,
+    "crc": 1519529037,
+    "plain_size": 3571724,
+    "method": 8
+  },
+  "training/invalid/alley_1/frame_0001.png": {
+    "offset": 3281120653,
+    "size": 364,
+    "crc": 1111135719,
+    "plain_size": 697,
+    "method": 8
+  },
+  "training/clean/ambush_2/frame_0001.png": {
+    "offset": 707965543,
+    "size": 521987,
+    "crc": 1056976270,
+    "plain_size": 521958,
+    "method": 8
+  },
+  "training/clean/ambush_2/frame_0002.png": {
+    "offset": 713151794,
+    "size": 494841,
+    "crc": 2067839421,
+    "plain_size": 494815,
+    "method": 8
+  },
+  "training/flow/ambush_2/frame_0001.flo": {
+    "offset": 2467376630,
+    "size": 3236761,
+    "crc": 227920387,
+    "plain_size": 3571724,
+    "method": 8
+  },
+  "training/invalid/ambush_2/frame_0001.png": {
+    "offset": 3280993058,
+    "size": 878,
+    "crc": 6599735,
+    "plain_size": 1078,
+    "method": 8
+  },
+  "training/clean/market_6/frame_0001.png": {
+    "offset": 743726553,
+    "size": 646121,
+    "crc": 1708876645,
+    "plain_size": 646328,
+    "method": 8
+  },
+  "training/clean/market_6/frame_0002.png": {
+    "offset": 766646310,
+    "size": 647107,
+    "crc": 1046283448,
+    "plain_size": 647558,
+    "method": 8
+  },
+  "training/flow/market_6/frame_0001.flo": {
+    "offset": 2570570145,
+    "size": 3245438,
+    "crc": 2332595993,
+    "plain_size": 3571724,
+    "method": 8
+  },
+  "training/invalid/market_6/frame_0001.png": {
+    "offset": 3281045485,
+    "size": 875,
+    "crc": 3719434050,
+    "plain_size": 1099,
+    "method": 8
+  },
+  "training/clean/market_5/frame_0001.png": {
+    "offset": 912996848,
+    "size": 558872,
+    "crc": 2331932421,
+    "plain_size": 559467,
+    "method": 8
+  },
+  "training/clean/market_5/frame_0002.png": {
+    "offset": 904767022,
+    "size": 541920,
+    "crc": 4056351544,
+    "plain_size": 542354,
+    "method": 8
+  },
+  "training/flow/market_5/frame_0001.flo": {
+    "offset": 1775776521,
+    "size": 3217358,
+    "crc": 3775962667,
+    "plain_size": 3571724,
+    "method": 8
+  },
+  "training/invalid/market_5/frame_0001.png": {
+    "offset": 3280775431,
+    "size": 740,
+    "crc": 326371513,
+    "plain_size": 972,
+    "method": 8
+  },
+  "training/clean/bamboo_1/frame_0001.png": {
+    "offset": 1110744945,
+    "size": 862399,
+    "crc": 540383111,
+    "plain_size": 862294,
+    "method": 8
+  },
+  "training/clean/bamboo_1/frame_0002.png": {
+    "offset": 1075666483,
+    "size": 862565,
+    "crc": 587405266,
+    "plain_size": 862433,
+    "method": 8
+  },
+  "training/flow/bamboo_1/frame_0001.flo": {
+    "offset": 728497416,
+    "size": 3239456,
+    "crc": 2737434696,
+    "plain_size": 3571724,
+    "method": 8
+  },
+  "training/invalid/bamboo_1/frame_0001.png": {
+    "offset": 3281083710,
+    "size": 402,
+    "crc": 3809309220,
+    "plain_size": 720,
+    "method": 8
+  },
+  "training/clean/market_2/frame_0001.png": {
+    "offset": 782321695,
+    "size": 587904,
+    "crc": 2956880298,
+    "plain_size": 587837,
+    "method": 8
+  },
+  "training/clean/market_2/frame_0002.png": {
+    "offset": 786502617,
+    "size": 594242,
+    "crc": 3145227329,
+    "plain_size": 594164,
+    "method": 8
+  },
+  "training/flow/market_2/frame_0001.flo": {
+    "offset": 1974326658,
+    "size": 3314250,
+    "crc": 668011974,
+    "plain_size": 3571724,
+    "method": 8
+  },
+  "training/invalid/market_2/frame_0001.png": {
+    "offset": 3280598695,
+    "size": 907,
+    "crc": 3568287687,
+    "plain_size": 1151,
+    "method": 8
+  },
+  "training/clean/bamboo_2/frame_0001.png": {
+    "offset": 950069806,
+    "size": 735131,
+    "crc": 606966366,
+    "plain_size": 735016,
+    "method": 8
+  },
+  "training/clean/bamboo_2/frame_0002.png": {
+    "offset": 926550800,
+    "size": 736563,
+    "crc": 4168061843,
+    "plain_size": 736448,
+    "method": 8
+  },
+  "training/flow/bamboo_2/frame_0001.flo": {
+    "offset": 1270692449,
+    "size": 3294773,
+    "crc": 3543474329,
+    "plain_size": 3571724,
+    "method": 8
+  },
+  "training/invalid/bamboo_2/frame_0001.png": {
+    "offset": 3281237881,
+    "size": 313,
+    "crc": 2677815423,
+    "plain_size": 663,
+    "method": 8
+  },
+  "training/clean/sleeping_2/frame_0001.png": {
+    "offset": 1182785973,
+    "size": 774243,
+    "crc": 453900475,
+    "plain_size": 774530,
+    "method": 8
+  },
+  "training/clean/sleeping_2/frame_0002.png": {
+    "offset": 1149705440,
+    "size": 774603,
+    "crc": 2260142903,
+    "plain_size": 774821,
+    "method": 8
+  },
+  "training/flow/sleeping_2/frame_0001.flo": {
+    "offset": 2306790023,
+    "size": 3230938,
+    "crc": 3602389275,
+    "plain_size": 3571724,
+    "method": 8
+  },
+  "training/invalid/sleeping_2/frame_0001.png": {
+    "offset": 3280756996,
+    "size": 216,
+    "crc": 4149909273,
+    "plain_size": 595,
+    "method": 8
+  },
+  "training/clean/ambush_7/frame_0001.png": {
+    "offset": 1205834259,
+    "size": 579724,
+    "crc": 184604359,
+    "plain_size": 580050,
+    "method": 8
+  },
+  "training/clean/ambush_7/frame_0002.png": {
+    "offset": 1188076719,
+    "size": 579600,
+    "crc": 1246085121,
+    "plain_size": 579975,
+    "method": 8
+  },
+  "training/flow/ambush_7/frame_0001.flo": {
+    "offset": 437648084,
+    "size": 3132830,
+    "crc": 774979447,
+    "plain_size": 3571724,
+    "method": 8
+  },
+  "training/invalid/ambush_7/frame_0001.png": {
+    "offset": 3281136339,
+    "size": 81,
+    "crc": 3844099362,
+    "plain_size": 513,
+    "method": 8
+  },
+  "training/clean/ambush_5/frame_0001.png": {
+    "offset": 650994036,
+    "size": 550531,
+    "crc": 831852001,
+    "plain_size": 551247,
+    "method": 8
+  },
+  "training/clean/ambush_5/frame_0002.png": {
+    "offset": 669530383,
+    "size": 547868,
+    "crc": 77999142,
+    "plain_size": 548435,
+    "method": 8
+  },
+  "training/flow/ambush_5/frame_0001.flo": {
+    "offset": 2925662496,
+    "size": 3270857,
+    "crc": 2157881495,
+    "plain_size": 3571724,
+    "method": 8
+  },
+  "training/invalid/ambush_5/frame_0001.png": {
+    "offset": 3280870428,
+    "size": 1132,
+    "crc": 3754403520,
+    "plain_size": 1258,
+    "method": 8
+  },
+  "training/clean/cave_4/frame_0001.png": {
+    "offset": 815105246,
+    "size": 655077,
+    "crc": 2579820071,
+    "plain_size": 655690,
+    "method": 8
+  },
+  "training/clean/cave_4/frame_0002.png": {
+    "offset": 809562911,
+    "size": 666195,
+    "crc": 1088386782,
+    "plain_size": 666703,
+    "method": 8
+  },
+  "training/flow/cave_4/frame_0001.flo": {
+    "offset": 1547369825,
+    "size": 3227852,
+    "crc": 1864531956,
+    "plain_size": 3571724,
+    "method": 8
+  },
+  "training/invalid/cave_4/frame_0001.png": {
+    "offset": 3281532725,
+    "size": 1726,
+    "crc": 3086559429,
+    "plain_size": 1816,
+    "method": 8
+  },
+  "training/clean/ambush_6/frame_0007.png": {
+    "offset": 837804585,
+    "size": 519508,
+    "crc": 2937550573,
+    "plain_size": 519751,
+    "method": 8
+  },
+  "training/clean/ambush_6/frame_0008.png": {
+    "offset": 834180996,
+    "size": 529014,
+    "crc": 2696891978,
+    "plain_size": 529251,
+    "method": 8
+  },
+  "training/flow/ambush_6/frame_0007.flo": {
+    "offset": 2377686280,
+    "size": 3284552,
+    "crc": 537855521,
+    "plain_size": 3571724,
+    "method": 8
+  },
+  "training/invalid/ambush_6/frame_0007.png": {
+    "offset": 3280639452,
+    "size": 861,
+    "crc": 3538295464,
+    "plain_size": 1062,
+    "method": 8
+  },
+  "training/clean/alley_2/frame_0017.png": {
+    "offset": 700161714,
+    "size": 564641,
+    "crc": 3399659735,
+    "plain_size": 564701,
+    "method": 8
+  },
+  "training/clean/alley_2/frame_0018.png": {
+    "offset": 690449302,
+    "size": 564090,
+    "crc": 768551484,
+    "plain_size": 564144,
+    "method": 8
+  },
+  "training/flow/alley_2/frame_0017.flo": {
+    "offset": 510697347,
+    "size": 3237063,
+    "crc": 1144524223,
+    "plain_size": 3571724,
+    "method": 8
+  },
+  "training/invalid/alley_2/frame_0017.png": {
+    "offset": 3281283658,
+    "size": 240,
+    "crc": 3239266274,
+    "plain_size": 607,
+    "method": 8
+  },
+  "training/clean/sleeping_1/frame_0017.png": {
+    "offset": 966888912,
+    "size": 571202,
+    "crc": 1496780554,
+    "plain_size": 571209,
+    "method": 8
+  },
+  "training/clean/sleeping_1/frame_0018.png": {
+    "offset": 972480771,
+    "size": 570087,
+    "crc": 527708390,
+    "plain_size": 570090,
+    "method": 8
+  },
+  "training/flow/sleeping_1/frame_0017.flo": {
+    "offset": 2775452979,
+    "size": 3179198,
+    "crc": 1367361289,
+    "plain_size": 3571724,
+    "method": 8
+  },
+  "training/invalid/sleeping_1/frame_0017.png": {
+    "offset": 3280970444,
+    "size": 97,
+    "crc": 3748680277,
+    "plain_size": 523,
+    "method": 8
+  },
+  "training/clean/bandage_1/frame_0017.png": {
+    "offset": 1049112944,
+    "size": 745123,
+    "crc": 1693862114,
+    "plain_size": 745552,
+    "method": 8
+  },
+  "training/clean/bandage_1/frame_0018.png": {
+    "offset": 1040218024,
+    "size": 746153,
+    "crc": 3924771911,
+    "plain_size": 746681,
+    "method": 8
+  },
+  "training/flow/bandage_1/frame_0017.flo": {
+    "offset": 1695389410,
+    "size": 1963485,
+    "crc": 1925868084,
+    "plain_size": 3571724,
+    "method": 8
+  },
+  "training/invalid/bandage_1/frame_0017.png": {
+    "offset": 3281143368,
+    "size": 283,
+    "crc": 4272883917,
+    "plain_size": 647,
+    "method": 8
+  },
+  "training/clean/ambush_4/frame_0011.png": {
+    "offset": 997496218,
+    "size": 603955,
+    "crc": 1991484301,
+    "plain_size": 604658,
+    "method": 8
+  },
+  "training/clean/ambush_4/frame_0012.png": {
+    "offset": 995325170,
+    "size": 586396,
+    "crc": 2260763610,
+    "plain_size": 587093,
+    "method": 8
+  },
+  "training/flow/ambush_4/frame_0011.flo": {
+    "offset": 945182131,
+    "size": 3154621,
+    "crc": 2770732098,
+    "plain_size": 3571724,
+    "method": 8
+  },
+  "training/invalid/ambush_4/frame_0011.png": {
+    "offset": 3281404212,
+    "size": 4831,
+    "crc": 2741896140,
+    "plain_size": 4831,
+    "method": 0
+  },
+  "training/clean/cave_2/frame_0017.png": {
+    "offset": 1130993520,
+    "size": 619621,
+    "crc": 2830448354,
+    "plain_size": 620048,
+    "method": 8
+  },
+  "training/clean/cave_2/frame_0018.png": {
+    "offset": 1137381554,
+    "size": 612989,
+    "crc": 3551363557,
+    "plain_size": 613260,
+    "method": 8
+  },
+  "training/flow/cave_2/frame_0017.flo": {
+    "offset": 162984767,
+    "size": 3184685,
+    "crc": 2436242824,
+    "plain_size": 3571724,
+    "method": 8
+  },
+  "training/invalid/cave_2/frame_0017.png": {
+    "offset": 3281033337,
+    "size": 806,
+    "crc": 3601868767,
+    "plain_size": 1022,
+    "method": 8
+  },
+  "training/clean/temple_2/frame_0017.png": {
+    "offset": 1224328845,
+    "size": 592834,
+    "crc": 3943027793,
+    "plain_size": 593027,
+    "method": 8
+  },
+  "training/clean/temple_2/frame_0018.png": {
+    "offset": 1215115222,
+    "size": 599631,
+    "crc": 3683195108,
+    "plain_size": 599840,
+    "method": 8
+  },
+  "training/flow/temple_2/frame_0017.flo": {
+    "offset": 32546403,
+    "size": 3252060,
+    "crc": 1327107294,
+    "plain_size": 3571724,
+    "method": 8
+  },
+  "training/invalid/temple_2/frame_0017.png": {
+    "offset": 3281212842,
+    "size": 1516,
+    "crc": 822615946,
+    "plain_size": 1684,
+    "method": 8
+  },
+  "training/clean/mountain_1/frame_0017.png": {
+    "offset": 716265364,
+    "size": 506367,
+    "crc": 3389383153,
+    "plain_size": 506327,
+    "method": 8
+  },
+  "training/clean/mountain_1/frame_0018.png": {
+    "offset": 724497434,
+    "size": 508828,
+    "crc": 4164056633,
+    "plain_size": 508789,
+    "method": 8
+  },
+  "training/flow/mountain_1/frame_0017.flo": {
+    "offset": 1042816147,
+    "size": 3203857,
+    "crc": 630915221,
+    "plain_size": 3571724,
+    "method": 8
+  },
+  "training/invalid/mountain_1/frame_0017.png": {
+    "offset": 3281581162,
+    "size": 392,
+    "crc": 2108460382,
+    "plain_size": 719,
+    "method": 8
+  },
+  "training/clean/shaman_2/frame_0017.png": {
+    "offset": 1014276585,
+    "size": 560600,
+    "crc": 3958374093,
+    "plain_size": 560732,
+    "method": 8
+  },
+  "training/clean/shaman_2/frame_0018.png": {
+    "offset": 1005212545,
+    "size": 561784,
+    "crc": 2748901054,
+    "plain_size": 561876,
+    "method": 8
+  },
+  "training/flow/shaman_2/frame_0017.flo": {
+    "offset": 789231341,
+    "size": 2284172,
+    "crc": 2476872670,
+    "plain_size": 3571724,
+    "method": 8
+  },
+  "training/invalid/shaman_2/frame_0017.png": {
+    "offset": 3281325632,
+    "size": 2093,
+    "crc": 2969957428,
+    "plain_size": 2150,
+    "method": 8
+  },
+  "training/clean/shaman_3/frame_0017.png": {
+    "offset": 623284727,
+    "size": 647258,
+    "crc": 855041586,
+    "plain_size": 647358,
+    "method": 8
+  },
+  "training/clean/shaman_3/frame_0018.png": {
+    "offset": 616089831,
+    "size": 648349,
+    "crc": 2851139926,
+    "plain_size": 648423,
+    "method": 8
+  },
+  "training/flow/shaman_3/frame_0017.flo": {
+    "offset": 3021527650,
+    "size": 3246664,
+    "crc": 4271635539,
+    "plain_size": 3571724,
+    "method": 8
+  },
+  "training/invalid/shaman_3/frame_0017.png": {
+    "offset": 3280960844,
+    "size": 103,
+    "crc": 3933777026,
+    "plain_size": 527,
+    "method": 8
+  },
+  "training/clean/alley_1/frame_0017.png": {
+    "offset": 895668793,
+    "size": 667313,
+    "crc": 2675498995,
+    "plain_size": 668067,
+    "method": 8
+  },
+  "training/clean/alley_1/frame_0018.png": {
+    "offset": 888437523,
+    "size": 667237,
+    "crc": 3404050543,
+    "plain_size": 667952,
+    "method": 8
+  },
+  "training/flow/alley_1/frame_0017.flo": {
+    "offset": 1421883148,
+    "size": 3187465,
+    "crc": 4145874858,
+    "plain_size": 3571724,
+    "method": 8
+  },
+  "training/invalid/alley_1/frame_0017.png": {
+    "offset": 3281127271,
+    "size": 350,
+    "crc": 4038971510,
+    "plain_size": 689,
+    "method": 8
+  },
+  "training/clean/ambush_2/frame_0007.png": {
+    "offset": 710563225,
+    "size": 397114,
+    "crc": 3151662825,
+    "plain_size": 397049,
+    "method": 8
+  },
+  "training/clean/ambush_2/frame_0008.png": {
+    "offset": 708487626,
+    "size": 406475,
+    "crc": 2490962558,
+    "plain_size": 406410,
+    "method": 8
+  },
+  "training/flow/ambush_2/frame_0007.flo": {
+    "offset": 2454759949,
+    "size": 3208714,
+    "crc": 1244676358,
+    "plain_size": 3571724,
+    "method": 8
+  },
+  "training/invalid/ambush_2/frame_0007.png": {
+    "offset": 3280997981,
+    "size": 769,
+    "crc": 220506367,
+    "plain_size": 1017,
+    "method": 8
+  },
+  "training/clean/market_6/frame_0013.png": {
+    "offset": 761926640,
+    "size": 706582,
+    "crc": 2601694384,
+    "plain_size": 706601,
+    "method": 8
+  },
+  "training/clean/market_6/frame_0014.png": {
+    "offset": 761214783,
+    "size": 711761,
+    "crc": 2896591432,
+    "plain_size": 711784,
+    "method": 8
+  },
+  "training/flow/market_6/frame_0013.flo": {
+    "offset": 2486828799,
+    "size": 3202887,
+    "crc": 1562357859,
+    "plain_size": 3571724,
+    "method": 8
+  },
+  "training/invalid/market_6/frame_0013.png": {
+    "offset": 3281055467,
+    "size": 945,
+    "crc": 305126733,
+    "plain_size": 1110,
+    "method": 8
+  },
+  "training/clean/market_5/frame_0017.png": {
+    "offset": 912046971,
+    "size": 500428,
+    "crc": 504315991,
+    "plain_size": 500441,
+    "method": 8
+  },
+  "training/clean/market_5/frame_0018.png": {
+    "offset": 917981440,
+    "size": 482361,
+    "crc": 2652728099,
+    "plain_size": 482321,
+    "method": 8
+  },
+  "training/flow/market_5/frame_0017.flo": {
+    "offset": 1769345152,
+    "size": 3214963,
+    "crc": 4145287844,
+    "plain_size": 3571724,
+    "method": 8
+  },
+  "training/invalid/market_5/frame_0017.png": {
+    "offset": 3280777482,
+    "size": 1180,
+    "crc": 97076109,
+    "plain_size": 1311,
+    "method": 8
+  },
+  "training/clean/bamboo_1/frame_0017.png": {
+    "offset": 1102201628,
+    "size": 857961,
+    "crc": 3064635878,
+    "plain_size": 857826,
+    "method": 8
+  },
+  "training/clean/bamboo_1/frame_0018.png": {
+    "offset": 1094501306,
+    "size": 858305,
+    "crc": 2485980995,
+    "plain_size": 858188,
+    "method": 8
+  },
+  "training/flow/bamboo_1/frame_0017.flo": {
+    "offset": 715538656,
+    "size": 3243553,
+    "crc": 1533371744,
+    "plain_size": 3571724,
+    "method": 8
+  },
+  "training/invalid/bamboo_1/frame_0017.png": {
+    "offset": 3281077922,
+    "size": 360,
+    "crc": 3982457841,
+    "plain_size": 691,
+    "method": 8
+  },
+  "training/clean/market_2/frame_0017.png": {
+    "offset": 776307687,
+    "size": 600053,
+    "crc": 1977199617,
+    "plain_size": 599982,
+    "method": 8
+  },
+  "training/clean/market_2/frame_0018.png": {
+    "offset": 770325313,
+    "size": 598743,
+    "crc": 1240510842,
+    "plain_size": 598696,
+    "method": 8
+  },
+  "training/flow/market_2/frame_0017.flo": {
+    "offset": 1967700443,
+    "size": 3318748,
+    "crc": 2229373763,
+    "plain_size": 3571724,
+    "method": 8
+  },
+  "training/invalid/market_2/frame_0017.png": {
+    "offset": 3280594702,
+    "size": 1009,
+    "crc": 17381150,
+    "plain_size": 1219,
+    "method": 8
+  },
+  "training/clean/bamboo_2/frame_0017.png": {
+    "offset": 958869222,
+    "size": 734899,
+    "crc": 2389104937,
+    "plain_size": 734790,
+    "method": 8
+  },
+  "training/clean/bamboo_2/frame_0018.png": {
+    "offset": 947130730,
+    "size": 733256,
+    "crc": 1504205870,
+    "plain_size": 733141,
+    "method": 8
+  },
+  "training/flow/bamboo_2/frame_0017.flo": {
+    "offset": 1237280201,
+    "size": 3296487,
+    "crc": 1541433865,
+    "plain_size": 3571724,
+    "method": 8
+  },
+  "training/invalid/bamboo_2/frame_0017.png": {
+    "offset": 3281238970,
+    "size": 626,
+    "crc": 2410720302,
+    "plain_size": 872,
+    "method": 8
+  },
+  "training/clean/sleeping_2/frame_0017.png": {
+    "offset": 1173290659,
+    "size": 779747,
+    "crc": 327338013,
+    "plain_size": 780029,
+    "method": 8
+  },
+  "training/clean/sleeping_2/frame_0018.png": {
+    "offset": 1165401283,
+    "size": 781147,
+    "crc": 545549639,
+    "plain_size": 781492,
+    "method": 8
+  },
+  "training/flow/sleeping_2/frame_0017.flo": {
+    "offset": 2271044787,
+    "size": 3239372,
+    "crc": 2529330379,
+    "plain_size": 3571724,
+    "method": 8
+  },
+  "training/invalid/sleeping_2/frame_0017.png": {
+    "offset": 3280759740,
+    "size": 201,
+    "crc": 2502273633,
+    "plain_size": 588,
+    "method": 8
+  },
+  "training/clean/ambush_7/frame_0017.png": {
+    "offset": 1212725948,
+    "size": 626518,
+    "crc": 11730261,
+    "plain_size": 626981,
+    "method": 8
+  },
+  "training/clean/ambush_7/frame_0018.png": {
+    "offset": 1203926044,
+    "size": 626807,
+    "crc": 2848086811,
+    "plain_size": 627205,
+    "method": 8
+  },
+  "training/flow/ambush_7/frame_0017.flo": {
+    "offset": 466262993,
+    "size": 3180584,
+    "crc": 1898120549,
+    "plain_size": 3571724,
+    "method": 8
+  },
+  "training/invalid/ambush_7/frame_0017.png": {
+    "offset": 3281134467,
+    "size": 81,
+    "crc": 3844099362,
+    "plain_size": 513,
+    "method": 8
+  },
+  "training/clean/ambush_5/frame_0017.png": {
+    "offset": 649876911,
+    "size": 576174,
+    "crc": 2066456858,
+    "plain_size": 576871,
+    "method": 8
+  },
+  "training/clean/ambush_5/frame_0018.png": {
+    "offset": 656495042,
+    "size": 580269,
+    "crc": 2425501236,
+    "plain_size": 580907,
+    "method": 8
+  },
+  "training/flow/ambush_5/frame_0017.flo": {
+    "offset": 2932209356,
+    "size": 3190530,
+    "crc": 2379027042,
+    "plain_size": 3571724,
+    "method": 8
+  },
+  "training/invalid/ambush_5/frame_0017.png": {
+    "offset": 3280867400,
+    "size": 735,
+    "crc": 1741499485,
+    "plain_size": 999,
+    "method": 8
+  },
+  "training/clean/cave_4/frame_0017.png": {
+    "offset": 823349775,
+    "size": 675687,
+    "crc": 2431216083,
+    "plain_size": 676438,
+    "method": 8
+  },
+  "training/clean/cave_4/frame_0018.png": {
+    "offset": 830256240,
+    "size": 667825,
+    "crc": 2861755177,
+    "plain_size": 668457,
+    "method": 8
+  },
+  "training/flow/cave_4/frame_0017.flo": {
+    "offset": 1576357450,
+    "size": 3212529,
+    "crc": 1710142987,
+    "plain_size": 3571724,
+    "method": 8
+  },
+  "training/invalid/cave_4/frame_0017.png": {
+    "offset": 3281529702,
+    "size": 1804,
+    "crc": 1281064697,
+    "plain_size": 1866,
+    "method": 8
+  },
+  "training/clean/ambush_6/frame_0013.png": {
+    "offset": 843936778,
+    "size": 609656,
+    "crc": 2603057466,
+    "plain_size": 610406,
+    "method": 8
+  },
+  "training/clean/ambush_6/frame_0014.png": {
+    "offset": 843294329,
+    "size": 642353,
+    "crc": 3525944985,
+    "plain_size": 643364,
+    "method": 8
+  },
+  "training/flow/ambush_6/frame_0013.flo": {
+    "offset": 2355462612,
+    "size": 3245414,
+    "crc": 3557609837,
+    "plain_size": 3571724,
+    "method": 8
+  },
+  "training/invalid/ambush_6/frame_0013.png": {
+    "offset": 3280630094,
+    "size": 527,
+    "crc": 2134534538,
+    "plain_size": 811,
+    "method": 8
+  },
+  "training/clean/alley_2/frame_0033.png": {
+    "offset": 704335629,
+    "size": 621529,
+    "crc": 292258627,
+    "plain_size": 621878,
+    "method": 8
+  },
+  "training/clean/alley_2/frame_0034.png": {
+    "offset": 703706867,
+    "size": 628667,
+    "crc": 3775841628,
+    "plain_size": 629081,
+    "method": 8
+  },
+  "training/flow/alley_2/frame_0033.flo": {
+    "offset": 494863253,
+    "size": 3037957,
+    "crc": 941167878,
+    "plain_size": 3571724,
+    "method": 8
+  },
+  "training/invalid/alley_2/frame_0033.png": {
+    "offset": 3281280338,
+    "size": 274,
+    "crc": 2594849247,
+    "plain_size": 640,
+    "method": 8
+  },
+  "training/clean/sleeping_1/frame_0033.png": {
+    "offset": 963537730,
+    "size": 540568,
+    "crc": 3716258331,
+    "plain_size": 540487,
+    "method": 8
+  },
+  "training/clean/sleeping_1/frame_0034.png": {
+    "offset": 962457562,
+    "size": 539410,
+    "crc": 3469536759,
+    "plain_size": 539325,
+    "method": 8
+  },
+  "training/flow/sleeping_1/frame_0033.flo": {
+    "offset": 2753087614,
+    "size": 3182621,
+    "crc": 2837039897,
+    "plain_size": 3571724,
+    "method": 8
+  },
+  "training/invalid/sleeping_1/frame_0033.png": {
+    "offset": 3280968996,
+    "size": 81,
+    "crc": 3844099362,
+    "plain_size": 513,
+    "method": 8
+  },
+  "training/clean/bandage_1/frame_0033.png": {
+    "offset": 1043926996,
+    "size": 740890,
+    "crc": 774950331,
+    "plain_size": 741244,
+    "method": 8
+  },
+  "training/clean/bandage_1/frame_0034.png": {
+    "offset": 1043185828,
+    "size": 741071,
+    "crc": 1421329091,
+    "plain_size": 741529,
+    "method": 8
+  },
+  "training/flow/bandage_1/frame_0033.flo": {
+    "offset": 1685666001,
+    "size": 1959038,
+    "crc": 2054116101,
+    "plain_size": 3571724,
+    "method": 8
+  },
+  "training/invalid/bandage_1/frame_0033.png": {
+    "offset": 3281141248,
+    "size": 168,
+    "crc": 1404858296,
+    "plain_size": 568,
+    "method": 8
+  },
+  "training/clean/ambush_4/frame_0021.png": {
+    "offset": 990701002,
+    "size": 538036,
+    "crc": 1793392712,
+    "plain_size": 538740,
+    "method": 8
+  },
+  "training/clean/ambush_4/frame_0022.png": {
+    "offset": 1002561144,
+    "size": 533476,
+    "crc": 3482330937,
+    "plain_size": 534195,
+    "method": 8
+  },
+  "training/flow/ambush_4/frame_0021.flo": {
+    "offset": 985563043,
+    "size": 3038894,
+    "crc": 335855767,
+    "plain_size": 3571724,
+    "method": 8
+  },
+  "training/invalid/ambush_4/frame_0021.png": {
+    "offset": 3281447316,
+    "size": 1847,
+    "crc": 2886712672,
+    "plain_size": 1955,
+    "method": 8
+  },
+  "training/clean/cave_2/frame_0033.png": {
+    "offset": 1135488222,
+    "size": 589558,
+    "crc": 2841904734,
+    "plain_size": 589679,
+    "method": 8
+  },
+  "training/clean/cave_2/frame_0034.png": {
+    "offset": 1134890535,
+    "size": 597593,
+    "crc": 3405522789,
+    "plain_size": 597742,
+    "method": 8
+  },
+  "training/flow/cave_2/frame_0033.flo": {
+    "offset": 182294686,
+    "size": 3243743,
+    "crc": 4546492,
+    "plain_size": 3571724,
+    "method": 8
+  },
+  "training/invalid/cave_2/frame_0033.png": {
+    "offset": 3281027857,
+    "size": 709,
+    "crc": 1340161220,
+    "plain_size": 937,
+    "method": 8
+  },
+  "training/clean/temple_2/frame_0033.png": {
+    "offset": 1229142254,
+    "size": 644879,
+    "crc": 2194143517,
+    "plain_size": 645386,
+    "method": 8
+  },
+  "training/clean/temple_2/frame_0034.png": {
+    "offset": 1228490707,
+    "size": 651451,
+    "crc": 116243781,
+    "plain_size": 651851,
+    "method": 8
+  },
+  "training/flow/temple_2/frame_0033.flo": {
+    "offset": 13076325,
+    "size": 3263326,
+    "crc": 1726737478,
+    "plain_size": 3571724,
+    "method": 8
+  },
+  "training/invalid/temple_2/frame_0033.png": {
+    "offset": 3281224483,
+    "size": 1272,
+    "crc": 1750258974,
+    "plain_size": 1458,
+    "method": 8
+  },
+  "training/clean/mountain_1/frame_0033.png": {
+    "offset": 720464323,
+    "size": 531490,
+    "crc": 3675676040,
+    "plain_size": 531415,
+    "method": 8
+  },
+  "training/clean/mountain_1/frame_0034.png": {
+    "offset": 719932621,
+    "size": 531604,
+    "crc": 2786596065,
+    "plain_size": 531558,
+    "method": 8
+  },
+  "training/flow/mountain_1/frame_0033.flo": {
+    "offset": 1065108389,
+    "size": 3180137,
+    "crc": 3954946399,
+    "plain_size": 3571724,
+    "method": 8
+  },
+  "training/invalid/mountain_1/frame_0033.png": {
+    "offset": 3281576861,
+    "size": 488,
+    "crc": 3274887076,
+    "plain_size": 786,
+    "method": 8
+  }
+}

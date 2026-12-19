@@ -1,0 +1,139 @@
+{
+  "image": "sha256:3eda40484a3aad65b4a464b406764c1b721a27a31d00184d2511590b43f6be94",
+  "limits": {
+    "cpus": 8,
+    "memory": "16g",
+    "pids": 512,
+    "user": "1000:1000"
+  },
+  "mounts": [],
+  "environment": {
+    "HOME": "/tmp/home",
+    "XDG_CACHE_HOME": "/tmp/cache",
+    "TMPDIR": "/tmp",
+    "NODE_PATH": "/opt/node_modules:/opt/native/node_modules",
+    "BROWSER_EXECUTABLE": "/opt/chromium/chrome",
+    "REMOTION_BROWSER_EXECUTABLE": "/opt/chromium/chrome",
+    "PYTHONUNBUFFERED": "1",
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "HYPERFRAMES_BROWSER_PATH": "/opt/chromium/chrome",
+    "HYPERFRAMES_NO_TELEMETRY": "1",
+    "HYPERFRAMES_NO_UPDATE_CHECK": "1",
+    "DO_NOT_TRACK": "1",
+    "OPENBLAS_NUM_THREADS": "8",
+    "MKL_NUM_THREADS": "8",
+    "NUMEXPR_NUM_THREADS": "8"
+  },
+  "commands": {
+    "node": "/usr/local/bin/node",
+    "python": "/opt/venv/bin/python3",
+    "ffmpeg": "/usr/bin/ffmpeg",
+    "ffprobe": "/usr/bin/ffprobe",
+    "chrome": "/opt/chromium/chrome",
+    "remotion_cli": "/opt/node_modules/.bin/remotion",
+    "blender": "/usr/local/bin/blender",
+    "hyperframes": "/usr/local/bin/hyperframes"
+  },
+  "status": "Visual Coding Bench shared video renderer",
+  "packages": {
+    "node": "22.22.0",
+    "python": "3.10.12",
+    "Pillow": "12.3.0",
+    "numpy": "2.2.6",
+    "ffmpeg": "4.4.2",
+    "ffprobe": "4.4.2",
+    "chromium": "148.0.7778.96",
+    "remotion": "4.0.532",
+    "@remotion/cli": "4.0.532",
+    "@remotion/renderer": "4.0.532",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "puppeteer-core": "25.11.0",
+    "p5": "2.3.3",
+    "p5.brush": "2.2.3",
+    "three": "0.180.0",
+    "blender": "4.5.14",
+    "hyperframes": "0.8.114",
+    "gsap": "3.13.0",
+    "@remotion/three": "4.0.532",
+    "@react-three/fiber": "9.8.2",
+    "opencv-python": "5.0.0.93"
+  },
+  "author_notes": "This is an offline renderer: no dependency downloads, browser downloads, or internet assets.\nRemotion 4.0.532 in this image: use --image-format=png together with --codec=h264 --pixel-format=yuv420p and the registered --browser-executable path when the task requires yuv420p. The default JPEG intermediate path can emit full-range yuvj420p despite --pixel-format=yuv420p, which does not satisfy the exact output specification. Verify color range and pixel format in your submitted program if needed; the executor does not rewrite or transcode your command.\nPython is 3.10.12; hashlib.file_digest is not available. Use APIs supported by the listed version.\nInclude all project text configuration files you require, including tsconfig.json when using TypeScript/Remotion. Installed node packages are at /opt/node_modules (native additions at /opt/native/node_modules); the executor supplies node_modules links. Three.js 0.180.0 is installed at /opt/node_modules/three. Do not write files under reserved node_modules paths. No VCB_* path aliases are promised beyond environment variables explicitly listed in this manifest.\nThe container has 8 CPUs and 16 GiB memory. Remotion concurrency must not exceed the CPU count visible to the process; setting OMP_NUM_THREADS can affect nproc and Remotion's detected CPU count.\nIf spawning FFmpeg with piped input/error streams, close stdin on every error/exit path before waiting for EOF, and drain stderr without creating a circular pipe wait. A renderer is not given additional model turns to fix a failed program.\nFor headless Three.js in Chromium, the validated software WebGL2 launch uses --use-gl=angle --use-angle=swiftshader --enable-unsafe-swiftshader with the registered browser. These are browser launch arguments, not arbitrary Remotion CLI switches. Blender 4.5.14 LTS, HyperFrames 0.8.114, GSAP 3.13.0, OpenCV and the Remotion/React Three Fiber integration are installed. Follow the shared Linux interface document supplied with the prompt; use installed paths and APIs rather than historical deployment notes.",
+  "validation_scope": {
+    "rendered": [
+      "original generation submit",
+      "original editing submit",
+      "Remotion PNG yuv420p",
+      "Three.js WebGL2"
+    ],
+    "real_model_calls": 0
+  },
+  "image_identity": {
+    "RootFS": {
+      "Type": "layers",
+      "Layers": [
+        "sha256:ea16cace89338c84eb6bcb91a7efdfcae6838fff359efe951858227436486c34",
+        "sha256:d3edccbc78e30e74f7d4e1cfd27909d48d264b697755fb14607ff502214126c2",
+        "sha256:1f9b7f147f3fc479bfc37eb6453350e2dc0e1c4e2b3f2e14062e9629e7e5da2e",
+        "sha256:87936cf13c02518e67d6b443714b31b76fbe9417f3dfaee2a910ae00333b2c5b",
+        "sha256:51c85a1485b35a612dbbcb908735abceeabf873f58dd17338ee03e342ee46699",
+        "sha256:11c2eb9adb1f378708daede3f68ac47e60bc0c4bd066c4f4d33309c7de47d5c3",
+        "sha256:01b42eca7d5669ecd1dd754d5a2b94de2d2b914b3d4691a908ad66af48d8f9b1",
+        "sha256:dd24e3b864a56b814524128864f8cb6ad15e7cef5559ef06a98426932f5413aa",
+        "sha256:b71b387044a68a1f2f325093572c66eb4312dd628ba03486cdef8e004d9523f9",
+        "sha256:40a77d7d94fd884414a64f17964dee8fe3b991021aa00e28625c60846656a690",
+        "sha256:ac2fd76f0540254a7defedbb99b30e88d254850e6abce09000e1b86572c0efca",
+        "sha256:70bc4dc90a701783d726c1915ad58642e7ecdacdfb1342bd9089f0236c33dfe9",
+        "sha256:f592ad574696627d9989fda4e93cdb88f5a236feb88f5243a1e92a3e68013e1a",
+        "sha256:70d542a61d0a05151e8b45bff0613461c96071c46999614d9cff2c768abe6b1b",
+        "sha256:f21ac26ba4013122c6ae0a52d01eaf2152a66e9b79efa4ec8c7814a4dff3f0c4",
+        "sha256:c6896eef8dcfcdf3a7f0018f01a4bb508891ca3a28f231e2f5caa22cf738a0c6",
+        "sha256:c17c8ae7a581e1dcac1756a6e2885d585571c2ab04d2f6030fbd3a5e204b8c72",
+        "sha256:377e33a30b0c2b350146ca1d2f4faf5d5e2673022b9b97f7d0911b938f9159aa",
+        "sha256:3bf1c0c5b74a9e2e452606ff8f55cdd2119ffc5b6d182ab0769876ec00a41ebd",
+        "sha256:5f20b22d8552b3f9d535241bbcc146d636fdde1af2bf8264863f9b47f90e8945"
+      ]
+    },
+    "Config": {
+      "ArgsEscaped": true,
+      "Cmd": [
+        "/bin/bash"
+      ],
+      "Entrypoint": null,
+      "Env": [
+        "PATH=/opt/venv/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+        "GODOT_BIN=/usr/local/bin/godot",
+        "GB_PYTHON=/opt/venv/bin/python3",
+        "HOME=/tmp/home",
+        "XDG_CACHE_HOME=/tmp/cache",
+        "TMPDIR=/tmp",
+        "NODE_PATH=/opt/node_modules:/opt/native/node_modules",
+        "BROWSER_EXECUTABLE=/opt/chromium/chrome",
+        "REMOTION_BROWSER_EXECUTABLE=/opt/chromium/chrome",
+        "PYTHONUNBUFFERED=1",
+        "PYTHONDONTWRITEBYTECODE=1",
+        "HYPERFRAMES_BROWSER_PATH=/opt/chromium/chrome",
+        "HYPERFRAMES_NO_TELEMETRY=1",
+        "HYPERFRAMES_NO_UPDATE_CHECK=1",
+        "DO_NOT_TRACK=1"
+      ],
+      "Labels": {
+        "org.gamebench.agent.mode": "godot",
+        "org.opencontainers.image.version": "22.04"
+      },
+      "OnBuild": null,
+      "Shell": [
+        "/bin/bash",
+        "-o",
+        "pipefail",
+        "-c"
+      ],
+      "User": "1000:1000",
+      "Volumes": null,
+      "WorkingDir": "/work"
+    },
+    "Architecture": "amd64",
+    "Os": "linux"
+  }
+}

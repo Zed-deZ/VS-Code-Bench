@@ -1,0 +1,7 @@
+Visual Coding Bench unified executor
+Copyright 2026 Visual Coding Bench contributors
+
+The vcbench executor and release tooling are licensed under Apache-2.0.
+Bundled original benchmark material, source adapters, fonts, runtimes, and inputs
+remain under their respective upstream terms; Apache-2.0 does not relicense them.
+See THIRD_PARTY.md and manifests/ for provenance and retained notices.

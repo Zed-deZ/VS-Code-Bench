@@ -1,0 +1,44 @@
+{
+  "protocol": "uniform-video-technical-repair-v2",
+  "environment_facts": {
+    "OS": "Ubuntu 24.04",
+    "system_python": "3.12.3",
+    "Blender": "4.5.15 LTS",
+    "Blender_python": "3.11.15",
+    "NumPy": "2.2.6",
+    "Pillow": "11.3.0",
+    "OpenCV_contrib": "4.12.0.88",
+    "SciPy": "1.16.2",
+    "MoviePy": "2.2.1",
+    "execution_network": "none",
+    "execution_seconds": 3600
+  },
+  "execution_image": "sha256:a4ea240e7df8d38e94243e03dc756bb244eb041fd59b8bd43a68190ed0ff1294",
+  "max_repair_rounds": 3,
+  "minimum_transport_cooldown_seconds": 600,
+  "execution_concurrency_max": 12,
+  "execution_seconds": 3600,
+  "execution_cpus": 16,
+  "execution_memory_gib": 64,
+  "network": "none",
+  "request_concurrency": {
+    "sol": 4,
+    "astra": 4,
+    "glm": 4,
+    "deepseek": 6,
+    "mimo": 6,
+    "minimax": 6
+  },
+  "request_byte_limits": {
+    "sol": 268435456,
+    "astra": 268435456,
+    "glm": 52428800,
+    "deepseek": null,
+    "mimo": null,
+    "minimax": null
+  },
+  "max_total_effective_answers": 4,
+  "repair_after_execution_failure": true,
+  "resource_environment_failure_blocks_repair": false,
+  "user_stop_blocks_repair": true
+}
