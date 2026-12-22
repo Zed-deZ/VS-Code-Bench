@@ -1,8 +1,8 @@
 # VS-Code Bench
 
-**Evaluating Language Models as Visual Producers through Code**
+**Evaluating Coding Agents as General-Purpose Visual Problem Solvers**
 
-[Dataset on Hugging Face](https://huggingface.co/datasets/galaxyKr/VS-Code-Bench) · [CV evaluation](cv/README.md) · [Media scorers](media/docs/SCORERS.md) · [中文说明](README.zh-CN.md)
+[Paper · arXiv:2612.34255](https://arxiv.org/abs/2612.34255) · [Dataset on Hugging Face](https://huggingface.co/datasets/galaxyKr/VS-Code-Bench) · [CV evaluation](cv/README.md) · [Media scorers](media/docs/SCORERS.md) · [中文说明](README.zh-CN.md)
 
 VS-Code Bench evaluates programs that generate and edit visual media or predict pixel-level arrays. This repository contains the evaluation tools. The [paper split](https://huggingface.co/datasets/galaxyKr/VS-Code-Bench/tree/main) fixes the task IDs, instructions, input hashes, and reference tables.
 
@@ -72,4 +72,20 @@ To score existing outputs, place a JSONL manifest next to the artifacts and run 
 
 The media source is the published 0.4.3 source archive (SHA-256 `689afd8af7f02a76944471293fcba3a60eec905eb24fde1396e6b30f918ecc10`). Its [license](media/LICENSE) and [notice](media/NOTICE) cover the executor as described there. Upstream datasets and scoring packages retain their own terms. The CV code preserves the study's source selection and metric implementations, with a standalone CLI, explicit integer sizes and configurable storage. No bundled model credentials, model answers or private scoring targets are needed to inspect the task split.
 
-Run `python -m pytest -q tests` from `media/` in its Linux environment and `python -m unittest discover -s tests` from `cv/` in its separate environment. A complete scoring run also needs the external resources listed above. Please cite *VS-Code Bench* and the original sources listed in the dataset's [media bibliography](https://huggingface.co/datasets/galaxyKr/VS-Code-Bench/blob/main/references-benchmark_references.bib) and [CV bibliography](https://huggingface.co/datasets/galaxyKr/VS-Code-Bench/blob/main/references-cv_sources.bib).
+Run `python -m pytest -q tests` from `media/` in its Linux environment and `python -m unittest discover -s tests` from `cv/` in its separate environment. A complete scoring run also needs the external resources listed above.
+
+## Citation
+
+Please cite [VS-Code Bench](https://arxiv.org/abs/2612.34255) and the original sources listed in the dataset's [media bibliography](https://huggingface.co/datasets/galaxyKr/VS-Code-Bench/blob/main/references-benchmark_references.bib) and [CV bibliography](https://huggingface.co/datasets/galaxyKr/VS-Code-Bench/blob/main/references-cv_sources.bib).
+
+```bibtex
+@misc{wei2026vscodebenchevaluatingcoding,
+      title={VS-Code Bench: Evaluating Coding Agents as General-Purpose Visual Problem Solvers},
+      author={Lai Wei and Yatai Li and Junhao Zhou and Xing Wang and Jin Wang and Xiaoyu Chen and Xuerui Qiu and Xiangyu Zou and Jun Lan and Huijia Zhu and Weiqiang Wang and Yue Wang and Linghe Kong and Weiran Huang},
+      year={2026},
+      eprint={2612.34255},
+      archivePrefix={arXiv},
+      primaryClass={cs.CV},
+      url={https://arxiv.org/abs/2612.34255},
+}
+```

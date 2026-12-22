@@ -1,6 +1,6 @@
 # VS-Code Bench 评测指南
 
-[Hugging Face 数据集](https://huggingface.co/datasets/galaxyKr/VS-Code-Bench) · [英文说明](README.md) · [CV 评分流程](cv/README.md) · [图像和视频评分器](media/docs/SCORERS.md)
+[论文 · arXiv:2612.34255](https://arxiv.org/abs/2612.34255) · [Hugging Face 数据集](https://huggingface.co/datasets/galaxyKr/VS-Code-Bench) · [英文说明](README.md) · [CV 评分流程](cv/README.md) · [图像和视频评分器](media/docs/SCORERS.md)
 
 论文共 1,373 题，包括图像生成 275 题、图像编辑 248 题、视频生成 200 题、视频编辑 300 题，以及七类像素级 CV 任务各 50 题。HF 提供题面、输入角色与哈希、来源及抽样清单、评分协议和论文结果表。使用第三方素材前请核对各自的使用条件。
 
@@ -25,3 +25,19 @@ python bench.py inputs --track video
 * 评分时，按来源配置裁判、权重、第三方评分程序和参考数据。缺少依赖时程序会报告缺项。先核查覆盖率，按各来源规则汇总，最后对同一方向的来源等权平均。
 * CV 使用单独的 Python 环境，在 `cv/` 下执行 `python evaluate.py prepare` 和 `python evaluate.py export`。按题独立作答，将输出放到 `predictions/<任务名>/test-001.npy` 等对应位置，再运行 `python evaluate.py score`。边缘检测需要额外编译 BSDS 评分器，详见 [CV 说明](cv/README.md)。
 * CV 默认覆盖 350 题。复现论文四方共有的 349 题时加 `--subset paper`，仅排除 DeepSeek 缺失的双目视差样本 M2006-Baby3。各类按原指标单独报告。
+
+## 引用
+
+如使用 VS-Code Bench，请引用[论文](https://arxiv.org/abs/2612.34255)和所用任务的原始来源。
+
+```bibtex
+@misc{wei2026vscodebenchevaluatingcoding,
+      title={VS-Code Bench: Evaluating Coding Agents as General-Purpose Visual Problem Solvers},
+      author={Lai Wei and Yatai Li and Junhao Zhou and Xing Wang and Jin Wang and Xiaoyu Chen and Xuerui Qiu and Xiangyu Zou and Jun Lan and Huijia Zhu and Weiqiang Wang and Yue Wang and Linghe Kong and Weiran Huang},
+      year={2026},
+      eprint={2612.34255},
+      archivePrefix={arXiv},
+      primaryClass={cs.CV},
+      url={https://arxiv.org/abs/2612.34255},
+}
+```
